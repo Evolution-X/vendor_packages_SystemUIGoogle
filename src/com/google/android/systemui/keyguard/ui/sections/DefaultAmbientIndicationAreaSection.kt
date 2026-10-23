@@ -50,6 +50,10 @@ constructor(
 
     private var ambientIndicationAreaHandle: DisposableHandle? = null
 
+    private val isPixel =
+        "google".equals(android.os.Build.BRAND, ignoreCase = true) ||
+            "google".equals(android.os.Build.MANUFACTURER, ignoreCase = true)
+
     override fun addViews(constraintLayout: ConstraintLayout) {
         val view =
             LayoutInflater.from(constraintLayout.context)
@@ -68,11 +72,14 @@ constructor(
             R.id.ambient_indication_container,
             ConstraintLayout.LayoutParams.MATCH_PARENT,
         )
-        if (keyguardUpdateMonitor.isUdfpsSupported()) {
+        // Only Pixels keep the stock placement under the sensor. On other UDFPS devices the band
+        // under it is too small (low sensors) or holds the dynamic bar card, which Now Playing
+        // would cover, so the container sits above the icon exactly like on non-UDFPS devices.
+        val belowSensor = isPixel && keyguardUpdateMonitor.isUdfpsSupported()
+        if (belowSensor) {
             constraintSet.constrainHeight(R.id.ambient_indication_container, 0)
-            // The layout's bottom margin only makes sense when sitting above the icon (non-UDFPS).
-            // Under the sensor it eats the whole band on devices with a low sensor and the
-            // container collapses to 0px, so lyrics/Now Playing get cut off.
+            // The layout's bottom margin is for sitting above the icon. Under the sensor it would
+            // eat into the band and can collapse the container, cutting off lyrics/Now Playing.
             constraintSet.setMargin(R.id.ambient_indication_container, ConstraintSet.BOTTOM, 0)
             // Never collapse below the pill height; if the band is smaller, grow downward from
             // the sensor instead of being squeezed.
