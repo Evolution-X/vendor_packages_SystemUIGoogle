@@ -68,7 +68,7 @@ constructor(
             )
         }
 
-    private fun isEnabled(userId: Int): Boolean {
+    override fun isEnabled(userId: Int): Boolean {
         val defaultValue =
             if (
                 context.resources.getBoolean(
