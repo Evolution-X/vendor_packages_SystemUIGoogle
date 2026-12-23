@@ -24,6 +24,7 @@ import com.android.systemui.qs.tiles.RotationLockTile;
 import com.android.systemui.res.R;
 import com.android.systemui.statusbar.policy.BatteryController;
 import com.android.systemui.statusbar.policy.DevicePostureController;
+import com.android.systemui.statusbar.policy.KeyguardStateController;
 import com.android.systemui.statusbar.policy.RotationLockController;
 import com.android.systemui.util.settings.SecureSettings;
 
@@ -51,7 +52,8 @@ public class RotationLockTileGoogle extends RotationLockTile {
             BatteryController batteryController,
             SecureSettings secureSettings,
             @Named(DEVICE_STATE_ROTATION_LOCK_DEFAULTS) String[] deviceStateRotationLockDefaults,
-            DevicePostureController devicePostureController) {
+            DevicePostureController devicePostureController,
+            KeyguardStateController keyguardStateController) {
         super(
                 host,
                 uiEventLogger,
@@ -65,7 +67,8 @@ public class RotationLockTileGoogle extends RotationLockTile {
                 rotationLockController,
                 privacyManager,
                 batteryController,
-                secureSettings);
+                secureSettings,
+                keyguardStateController);
         mDevicePostureController = devicePostureController;
         mIsPerDeviceStateRotationLockEnabled = deviceStateRotationLockDefaults.length > 0;
     }

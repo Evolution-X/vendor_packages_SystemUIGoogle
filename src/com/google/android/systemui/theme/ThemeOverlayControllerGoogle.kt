@@ -86,6 +86,7 @@ constructor(
         activityManager,
         systemPropertiesHelper,
         headlessSystemUserMode,
+        configurationController,
     ) {
     private val configurationChangedListener =
         object : ConfigurationController.ConfigurationListener {

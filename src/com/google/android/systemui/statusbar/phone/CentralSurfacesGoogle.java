@@ -30,6 +30,7 @@ import com.android.systemui.bouncer.domain.interactor.AlternateBouncerInteractor
 import com.android.systemui.brightness.data.repository.BrightnessMirrorShowingRepository;
 import com.android.systemui.broadcast.BroadcastDispatcher;
 import com.android.systemui.broadcast.BroadcastSender;
+import com.android.systemui.charging.ChargingAnimationViewController;
 import com.android.systemui.charging.WiredChargingRippleController;
 import com.android.systemui.classifier.FalsingCollector;
 import com.android.systemui.colorextraction.SysuiColorExtractor;
@@ -38,6 +39,8 @@ import com.android.systemui.dagger.SysUISingleton;
 import com.android.systemui.dagger.qualifiers.Main;
 import com.android.systemui.dagger.qualifiers.UiBackground;
 import com.android.systemui.demomode.DemoModeController;
+import com.android.systemui.dt2s.DoubleTapToSleepController;
+import com.android.systemui.edgelight.EdgeLightViewController;
 import com.android.systemui.emergency.EmergencyGestureModule.EmergencyGestureIntentFactory;
 import com.android.systemui.fragments.FragmentService;
 import com.android.systemui.keyguard.KeyguardUnlockAnimationController;
@@ -45,6 +48,7 @@ import com.android.systemui.keyguard.KeyguardViewMediator;
 import com.android.systemui.keyguard.ScreenLifecycle;
 import com.android.systemui.keyguard.WakefulnessLifecycle;
 import com.android.systemui.log.SessionTracker;
+import com.android.systemui.media.MediaViewController;
 import com.android.systemui.media.NotificationMediaManager;
 import com.android.systemui.navigationbar.NavigationBarController;
 import com.android.systemui.notetask.NoteTaskController;
@@ -52,6 +56,7 @@ import com.android.systemui.plugins.ActivityStarter;
 import com.android.systemui.plugins.FalsingManager;
 import com.android.systemui.plugins.PluginManager;
 import com.android.systemui.power.domain.interactor.PowerInteractor;
+import com.android.systemui.pulse.PulseViewController;
 import com.android.systemui.scene.domain.interactor.WindowRootViewVisibilityInteractor;
 import com.android.systemui.settings.UserTracker;
 import com.android.systemui.shade.CameraLauncher;
@@ -103,7 +108,9 @@ import com.android.systemui.statusbar.policy.ExtensionController;
 import com.android.systemui.statusbar.policy.KeyguardStateController;
 import com.android.systemui.statusbar.policy.UserInfoControllerImpl;
 import com.android.systemui.topui.TopUiController;
+import com.android.systemui.tuner.TunerService;
 import com.android.systemui.util.WallpaperController;
+import com.android.systemui.util.WallpaperDepthUtils;
 import com.android.systemui.util.concurrency.DelayableExecutor;
 import com.android.systemui.util.concurrency.MessageRouter;
 import com.android.systemui.util.kotlin.JavaAdapter;
@@ -318,7 +325,15 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
             QuickAccessWalletController walletController,
             WindowManager windowManager,
             WindowManagerProvider windowManagerProvider,
-            SessionTracker sessionTracker) {
+            SessionTracker sessionTracker,
+            Lazy<DoubleTapToSleepController> doubleTapToSleepControllerLazy,
+            @Main Handler mainHandler,
+            TunerService tunerService,
+            MediaViewController mediaViewController,
+            PulseViewController pulseViewController,
+            WallpaperDepthUtils wallpaperDepthUtils,
+            EdgeLightViewController edgeLightViewController,
+            ChargingAnimationViewController chargingAnimationViewController) {
         super(
                 context,
                 notificationsController,
@@ -356,6 +371,7 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
                 statusBarStateController,
                 bubblesOptional,
                 noteTaskControllerLazy,
+                doubleTapToSleepControllerLazy,
                 deviceProvisionedController,
                 navigationBarController,
                 accessibilityFloatingMenuController,
@@ -396,6 +412,7 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
                 statusBarHideIconsForBouncerManager,
                 lockscreenShadeTransitionController,
                 keyguardUnlockAnimationController,
+                mainHandler,
                 delayableExecutor,
                 messageRouter,
                 wallpaperManager,
@@ -408,6 +425,7 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
                 lightRevealScrim,
                 alternateBouncerInteractor,
                 userTracker,
+                tunerService,
                 activityStarter,
                 brightnessMirrorShowingRepository,
                 glanceableHubContainerController,
@@ -415,7 +433,12 @@ public class CentralSurfacesGoogle extends CentralSurfacesImpl {
                 walletController,
                 windowManager,
                 windowManagerProvider,
-                sessionTracker);
+                sessionTracker,
+                mediaViewController,
+                pulseViewController,
+                wallpaperDepthUtils,
+                edgeLightViewController,
+                chargingAnimationViewController);
         mContext = context;
         mBroadcastSender = broadcastSender;
         mDockObserver = dockObserver;
