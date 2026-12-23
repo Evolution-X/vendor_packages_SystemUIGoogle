@@ -12,6 +12,7 @@ import android.app.Service;
 import android.content.Context;
 import android.hardware.SensorPrivacyManager;
 import android.hardware.usb.UsbManager;
+import android.os.Build;
 import android.os.IThermalService;
 import android.os.ServiceManager;
 
@@ -25,6 +26,7 @@ import com.android.systemui.actioncorner.ActionCornerModule;
 import com.android.systemui.ambientcue.AmbientCueModule;
 import com.android.systemui.apps.data.AppsDataModule;
 import com.android.systemui.biometrics.FingerprintInteractiveToAuthProvider;
+import com.android.systemui.biometrics.FingerprintInteractiveToAuthProviderImpl;
 import com.android.systemui.biometrics.FingerprintReEnrollNotification;
 import com.android.systemui.brightness.dialog.dagger.BrightnessDialogModule;
 import com.android.systemui.communal.dagger.CommunalStartableModule;
@@ -419,6 +421,11 @@ public abstract class SystemUIGoogleModule {
             Context context,
             SecureSettings secureSettings,
             SelectedUserInteractor selectedUserInteractor) {
+        // The Google one is for the fingerprint HAL and the defaults of Pixels.
+        if (!"Google".equals(Build.MANUFACTURER)) {
+            return new FingerprintInteractiveToAuthProviderImpl(
+                    bgDispatcher, context, secureSettings, selectedUserInteractor);
+        }
         return new FingerprintInteractiveToAuthProviderGoogle(
                 bgDispatcher, context, secureSettings, selectedUserInteractor);
     }
