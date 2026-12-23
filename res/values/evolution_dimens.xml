@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Evolution X
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="ambient_indication_row_spacing">8dp</dimen>
+    <dimen name="ambient_indication_udfps_min_height">100dp</dimen>
+</resources>

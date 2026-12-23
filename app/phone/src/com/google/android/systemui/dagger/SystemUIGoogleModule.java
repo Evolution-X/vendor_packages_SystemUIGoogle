@@ -119,6 +119,7 @@ import com.android.systemui.wallpapers.dagger.WallpaperModule;
 
 import com.google.android.systemui.DisplayCutoutEmulationAdapter;
 import com.google.android.systemui.GoogleServices;
+import com.google.android.systemui.ambientmusic.nonpixel.NonPixelAmbientIndicationCoreStartable;
 import com.google.android.systemui.assist.AssistGoogleModule;
 import com.google.android.systemui.batterysaver.BatterySaverGoogleModule;
 import com.google.android.systemui.biometrics.BiometricsGoogleModule;
@@ -539,6 +540,12 @@ public abstract class SystemUIGoogleModule {
     @IntoMap
     @ClassKey(AmbientIndicationCoreStartable.class)
     abstract CoreStartable bindAmbientIndicationCoreStartable(AmbientIndicationCoreStartable impl);
+
+    @Binds
+    @IntoMap
+    @ClassKey(NonPixelAmbientIndicationCoreStartable.class)
+    abstract CoreStartable bindNonPixelAmbientIndicationCoreStartable(
+            NonPixelAmbientIndicationCoreStartable impl);
 
     @Binds
     @IntoMap

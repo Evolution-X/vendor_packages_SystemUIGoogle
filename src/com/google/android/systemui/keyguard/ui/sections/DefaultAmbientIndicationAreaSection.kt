@@ -4,12 +4,16 @@
 
 package com.google.android.systemui.keyguard.ui.sections
 
+import android.content.Context
+import android.os.Build
 import android.view.LayoutInflater
 import android.view.View
+import androidx.constraintlayout.widget.Barrier
 import androidx.constraintlayout.widget.ConstraintLayout
 import androidx.constraintlayout.widget.ConstraintSet
 import com.android.keyguard.KeyguardUpdateMonitor
 import com.android.systemui.common.ui.domain.interactor.ConfigurationInteractor
+import com.android.systemui.dagger.qualifiers.Application
 import com.android.systemui.dagger.qualifiers.Background
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.graphics.ImageLoader
@@ -24,6 +28,7 @@ import com.android.systemui.util.concurrency.DelayableExecutor
 import com.android.systemui.util.wakelock.DelayedWakeLock
 import com.google.android.systemui.keyguard.ui.binder.KeyguardAmbientIndicationAreaViewBinder
 import com.google.android.systemui.keyguard.ui.viewmodel.KeyguardAmbientIndicationViewModel
+import com.google.android.systemui.res.R
 import java.util.concurrent.Executor
 import javax.inject.Inject
 import kotlinx.coroutines.DisposableHandle
@@ -31,6 +36,7 @@ import kotlinx.coroutines.DisposableHandle
 class DefaultAmbientIndicationAreaSection
 @Inject
 constructor(
+    @Application private val context: Context,
     private val keyguardAmbientIndicationViewModel: KeyguardAmbientIndicationViewModel,
     private val powerInteractor: PowerInteractor,
     private val keyguardUpdateMonitor: KeyguardUpdateMonitor,
@@ -47,11 +53,21 @@ constructor(
 
     private var ambientIndicationAreaHandle: DisposableHandle? = null
 
+    private val isPixel =
+        "google".equals(Build.BRAND, ignoreCase = true) ||
+            "google".equals(Build.MANUFACTURER, ignoreCase = true)
+
     override fun addViews(constraintLayout: ConstraintLayout) {
         val view =
             LayoutInflater.from(constraintLayout.context)
                 .inflate(AR.layout.ambient_indication, constraintLayout, false)
         constraintLayout.addView(view)
+        constraintLayout.addView(
+            Barrier(constraintLayout.context).apply {
+                id = R.id.ambient_indication_top_barrier
+                setAllowsGoneWidget(false)
+            }
+        )
     }
 
     override fun applyConstraints(constraintSet: ConstraintSet) {
@@ -59,8 +75,19 @@ constructor(
             AR.id.ambient_indication_container,
             ConstraintLayout.LayoutParams.MATCH_PARENT,
         )
-        if (keyguardUpdateMonitor.isUdfpsSupported()) {
+        // Only Pixels keep the stock placement under the sensor. On other UDFPS devices the band
+        // under it is too small, so the container sits above the icon like without UDFPS.
+        val belowSensor = isPixel && keyguardUpdateMonitor.isUdfpsSupported()
+        if (belowSensor) {
             constraintSet.constrainHeight(AR.id.ambient_indication_container, 0)
+            // The layout's bottom margin is for sitting above the icon. Under the sensor it can
+            // collapse the container.
+            constraintSet.setMargin(AR.id.ambient_indication_container, ConstraintSet.BOTTOM, 0)
+            constraintSet.constrainMinHeight(
+                AR.id.ambient_indication_container,
+                context.resources.getDimensionPixelSize(R.dimen.ambient_indication_udfps_min_height),
+            )
+            constraintSet.setVerticalBias(AR.id.ambient_indication_container, 0f)
             constraintSet.connect(
                 AR.id.ambient_indication_container,
                 ConstraintSet.TOP,
@@ -86,6 +113,20 @@ constructor(
                 ConstraintSet.END,
             )
         } else {
+            // Charging and other indications can sit above a low fingerprint sensor. Stay above
+            // whichever view starts higher.
+            constraintSet.createBarrier(
+                R.id.ambient_indication_top_barrier,
+                Barrier.TOP,
+                0,
+                *intArrayOf(AR.id.device_entry_icon_view, AR.id.keyguard_indication_area),
+            )
+            constraintSet
+                .getConstraint(R.id.ambient_indication_top_barrier)
+                .layout
+                .mBarrierAllowsGoneWidgets = false
+            constraintSet.clear(AR.id.ambient_indication_container, ConstraintSet.TOP)
+            constraintSet.constrainMinHeight(AR.id.ambient_indication_container, 0)
             constraintSet.constrainHeight(
                 AR.id.ambient_indication_container,
                 ConstraintSet.WRAP_CONTENT,
@@ -93,8 +134,9 @@ constructor(
             constraintSet.connect(
                 AR.id.ambient_indication_container,
                 ConstraintSet.BOTTOM,
-                AR.id.device_entry_icon_view,
+                R.id.ambient_indication_top_barrier,
                 ConstraintSet.TOP,
+                context.resources.getDimensionPixelSize(R.dimen.ambient_indication_row_spacing),
             )
             constraintSet.connect(
                 AR.id.ambient_indication_container,
@@ -136,6 +178,9 @@ constructor(
         val view = constraintLayout.findViewById<View>(AR.id.ambient_indication_container)
         if (view != null) {
             constraintLayout.removeView(view)
+        }
+        constraintLayout.findViewById<View>(R.id.ambient_indication_top_barrier)?.let {
+            constraintLayout.removeView(it)
         }
     }
 }

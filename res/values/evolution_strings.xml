@@ -6,4 +6,8 @@
 <resources>
     <string name="calendar_quick_affordance_label">Calendar</string>
     <string name="calculator_quick_affordance_label">Calculator</string>
+
+    <string name="ambient_music_searching">Identifying song</string>
+    <string name="ambient_music_no_match">Couldn\'t identify song</string>
+    <string name="ambient_music_play_with">Play with</string>
 </resources>

@@ -8,6 +8,7 @@ import android.app.WallpaperColors
 import android.content.Context
 import android.content.theming.ThemeStyle
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Matrix
 import android.graphics.drawable.BitmapDrawable
@@ -16,13 +17,20 @@ import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.LayerDrawable
 import android.net.Uri
 import android.os.Handler
+import android.util.Log
 import com.android.systemui.graphics.ImageLoader
 import com.android.systemui.monet.ColorScheme
 import com.android.systemui.util.getColorWithAlpha
 import com.google.android.systemui.res.R
+import java.net.HttpURLConnection
+import java.net.URL
 import java.util.concurrent.Executor
 
 object AmbientIndicationArtworkHelper {
+
+    private const val TAG = "AmbientArtwork"
+    private const val ART_HTTP_CONNECT_MS = 5000
+    private const val ART_HTTP_READ_MS = 5000
 
     @JvmField @Volatile var lastArtworkResult: ArtworkResult? = null
 
@@ -56,12 +64,16 @@ object AmbientIndicationArtworkHelper {
             }
 
             val bitmap =
-                imageLoader.loadBitmapSync(
-                    ImageLoader.Uri(albumArtUri),
-                    targetWidth,
-                    targetWidth,
-                    android.graphics.ImageDecoder.ALLOCATOR_SOFTWARE,
-                )
+                if (albumArtUri.scheme == "http" || albumArtUri.scheme == "https") {
+                    loadRemoteBitmap(albumArtUri)
+                } else {
+                    imageLoader.loadBitmapSync(
+                        ImageLoader.Uri(albumArtUri),
+                        targetWidth,
+                        targetWidth,
+                        android.graphics.ImageDecoder.ALLOCATOR_SOFTWARE,
+                    )
+                }
 
             if (bitmap == null) {
                 mainHandler.post { callback(null, null, albumArtUri, null) }
@@ -77,6 +89,30 @@ object AmbientIndicationArtworkHelper {
                 mainHandler,
                 callback,
             )
+        }
+    }
+
+    /**
+     * ImageLoader only decodes through ContentResolver, so it cannot open the https cover URL that
+     * online recognition returns. Fetch it directly.
+     */
+    private fun loadRemoteBitmap(uri: Uri): Bitmap? {
+        var connection: HttpURLConnection? = null
+        return try {
+            connection =
+                (URL(uri.toString()).openConnection() as HttpURLConnection).apply {
+                    connectTimeout = ART_HTTP_CONNECT_MS
+                    readTimeout = ART_HTTP_READ_MS
+                    requestMethod = "GET"
+                }
+            if (connection.responseCode !in 200..299) return null
+            val bytes = connection.inputStream.use { it.readBytes() }
+            BitmapFactory.decodeByteArray(bytes, 0, bytes.size)
+        } catch (e: Exception) {
+            Log.w(TAG, "Remote album art failed for $uri", e)
+            null
+        } finally {
+            connection?.disconnect()
         }
     }
 

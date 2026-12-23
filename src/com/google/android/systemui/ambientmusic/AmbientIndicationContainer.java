@@ -366,7 +366,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
     @Override
     public void onDozingChanged(boolean isDozing) {
         mDozing = isDozing;
-        setVisibility(mStatusBarState == StatusBarState.KEYGUARD ? View.VISIBLE : View.INVISIBLE);
+        updateRootVisibility();
         if (mUsingExtendedIndication && mAmbientIndicationExtendedContainer != null) {
             mAmbientIndicationExtendedContainer.setEnabled(!isDozing);
             updateColors();
@@ -386,7 +386,20 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
     @Override
     public void onStateChanged(int state) {
         mStatusBarState = state;
-        setVisibility(state == StatusBarState.KEYGUARD ? View.VISIBLE : View.INVISIBLE);
+        updateRootVisibility();
+    }
+
+    /** An empty container still takes up space on the lockscreen, so collapse it. */
+    private void updateRootVisibility() {
+        boolean hasContent =
+                mAmbientMusicText != null
+                        || !TextUtils.isEmpty(mReverseChargingMessage)
+                        || !TextUtils.isEmpty(mWirelessChargingMessage);
+        if (mStatusBarState != StatusBarState.KEYGUARD) {
+            setVisibility(View.INVISIBLE);
+        } else {
+            setVisibility(hasContent ? View.VISIBLE : View.GONE);
+        }
     }
 
     @Override
@@ -407,7 +420,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                 && mOpenIntent != null) {
             mPowerInteractor.wakeUpIfDozing(
                     "AMBIENT_MUSIC_CLICK", PowerManager.WAKE_REASON_GESTURE);
-            if (mAmbientSkipUnlock) {
+            if (mAmbientSkipUnlock && mOpenIntent.isBroadcast()) {
                 sendBroadcastWithoutDismissingKeyguard(mOpenIntent);
             } else {
                 mActivityStarter.startPendingIntentDismissingKeyguard(mOpenIntent);
@@ -438,13 +451,16 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
             if (!mIsCurrentlyInExpandedState) {
                 if (mExtendedIndication.expandedIndicationData != null) {
                     performExpandAnimation();
+                    return;
                 }
                 PendingIntent expandIntent = mExtendedIndication.expandIntent;
                 if (expandIntent != null) {
                     mPowerInteractor.wakeUpIfDozing(
                             "AMBIENT_MUSIC_CLICK", PowerManager.WAKE_REASON_GESTURE);
                     sendBroadcastWithoutDismissingKeyguard(expandIntent);
+                    return;
                 }
+                onTextClick();
             } else {
                 onTextClick();
             }
@@ -681,6 +697,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                         : View.GONE);
         mAmbientIndicationTextContainer.setVisibility(
                 TextUtils.isEmpty(text) ? View.GONE : View.VISIBLE);
+        updateRootVisibility();
 
         if (!mIsCurrentlyInExpandedState
                 && isExtendedIndicationRecognitionResult()
@@ -701,6 +718,13 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
             mTempTextViewExtended.setText(null);
             runSongChangeSlideAnimation(measuredWidth, realSetWidth, newSong, newArtist);
             return;
+        }
+
+        if (!mUsingExtendedIndication || !mExtendedIndication.isSongSearching) {
+            // The searching state hides this container and relies on a delayed animation to
+            // bring it back. Make sure leaving that state never leaves it invisible.
+            mAmbientIndicationCollapsedContainer.setAlpha(1.0f);
+            mAmbientIndicationCollapsedContainer.setTranslationY(0.0f);
         }
 
         if (mUsingExtendedIndication && mExtendedIndication.isSongSearching) {
@@ -1200,8 +1224,14 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
                 expandedIndicationData.isFavorite
                         ? getContext().getString(R.string.accessibility_now_playing_like_icon)
                         : getContext().getString(R.string.accessibility_now_playing_unlike_icon));
-        if (TextUtils.isEmpty(dmpPackageName) || expandedIndicationData.dmpIntent == null) {
+        if (expandedIndicationData.dmpIntent == null) {
             mAmbientIndicationPlayContainer.setVisibility(View.GONE);
+            return;
+        }
+        if (TextUtils.isEmpty(dmpPackageName)) {
+            // No single target app (e.g. the system chooser), so use a generic icon.
+            mAmbientIndicationPlayIcon.setImageResource(R.drawable.ic_now_playing_play);
+            mAmbientIndicationPlayContainer.setVisibility(View.VISIBLE);
             return;
         }
         Drawable applicationIcon = mMusicAppIconCache.get(dmpPackageName);
