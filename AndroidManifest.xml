@@ -201,7 +201,7 @@
         <!-- MinMode -->
         <provider
             android:name="com.google.android.systemui.minmode.MinModeProvider"
-            android:authorities="@string/minmode_provider_authority"
+            android:authorities="com.android.systemui.minmode.minmodeprovider"
             android:exported="true"/>
     </application>
 </manifest>
