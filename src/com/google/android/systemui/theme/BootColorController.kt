@@ -5,10 +5,15 @@
 package com.google.android.systemui.theme
 
 import android.app.ThemeManager
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
 import android.content.theming.ThemeInfo
 import android.os.UserHandle
 import android.util.Log
 import com.android.systemui.CoreStartable
+import com.android.systemui.broadcast.BroadcastDispatcher
 import com.android.systemui.dagger.SysUISingleton
 import com.android.systemui.dagger.qualifiers.Main
 import com.android.systemui.flags.SystemPropertiesHelper
@@ -27,11 +32,19 @@ constructor(
     private val systemPropertiesHelper: SystemPropertiesHelper,
     private val bootAnimationColorsProvider: BootAnimationColorsProvider,
     @Main private val mainExecutor: Executor,
+    private val broadcastDispatcher: BroadcastDispatcher,
 ) : CoreStartable {
 
     private val themeListener =
         object : ThemeManager.OnThemeChangedListener {
             override fun onThemeChanged(themeInfo: ThemeInfo) {
+                setBootColorSystemProps()
+            }
+        }
+
+    private val bootAnimationStyleReceiver =
+        object : BroadcastReceiver() {
+            override fun onReceive(context: Context, intent: Intent) {
                 setBootColorSystemProps()
             }
         }
@@ -51,6 +64,12 @@ constructor(
         } catch (e: Exception) {
             Log.e(TAG, "Failed to add theme changed listener", e)
         }
+        broadcastDispatcher.registerReceiver(
+            bootAnimationStyleReceiver,
+            IntentFilter(ACTION_BOOTANIM_STYLE_CHANGED),
+            mainExecutor,
+            UserHandle.ALL,
+        )
         setBootColorSystemProps()
     }
 
@@ -76,5 +95,7 @@ constructor(
 
     private companion object {
         const val TAG = "BootColorController"
+        const val ACTION_BOOTANIM_STYLE_CHANGED =
+            "org.evolution.intent.action.BOOTANIM_STYLE_CHANGED"
     }
 }
