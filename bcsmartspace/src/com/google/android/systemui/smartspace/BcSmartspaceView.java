@@ -70,6 +70,7 @@ public class BcSmartspaceView extends FrameLayout
     public boolean mHasPerformedLongPress;
     public boolean mHasPerformedLongPressOnDots;
     public boolean mHasPostedLongPress;
+    private boolean mHiddenByPolicy;
     public float mInitialTouchX;
     public float mInitialTouchY;
     public boolean mInterceptingTouchForPagerDots;
@@ -773,7 +774,7 @@ public class BcSmartspaceView extends FrameLayout
     public final void setDozeAmount(float dozeAmount) {
         List<SmartspaceTarget> previousTargets = mAdapter.getSmartspaceTargets();
         mAdapter.setDozeAmount(dozeAmount);
-        if (!mAdapter.getSmartspaceTargets().isEmpty()) {
+        if (!mAdapter.getSmartspaceTargets().isEmpty() && !mHiddenByPolicy) {
             BcSmartspaceTemplateDataUtils.updateVisibility(this, View.VISIBLE);
         }
         float alpha;
@@ -853,6 +854,19 @@ public class BcSmartspaceView extends FrameLayout
     public final void setHighContrastBackgroundColor(int wallpaperColorHints) {
         // R8 inlined an adapter call here; only its null check on mAdapter is left.
         Objects.requireNonNull(mAdapter);
+    }
+
+    @Override
+    public final void setHiddenByPolicy(boolean hidden) {
+        if (mHiddenByPolicy == hidden) {
+            return;
+        }
+        mHiddenByPolicy = hidden;
+        if (hidden) {
+            BcSmartspaceTemplateDataUtils.updateVisibility(this, View.GONE);
+        } else if (!mAdapter.getSmartspaceTargets().isEmpty()) {
+            BcSmartspaceTemplateDataUtils.updateVisibility(this, View.VISIBLE);
+        }
     }
 
     @Override
