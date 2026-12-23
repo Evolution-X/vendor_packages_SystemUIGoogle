@@ -379,7 +379,10 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
             return mContext.getResources()
                     .getString(com.android.systemui.res.R.string.keyguard_charged);
         }
-        if (!isChargingStringV2Enabled()) {
+        // The base class adds the wattage, voltage and temperature, and knows the OEM chargers.
+        if (!isChargingStringV2Enabled()
+                || mChargingSpeed == BatteryStatus.CHARGING_OEM
+                || isBatteryInfoEnabled()) {
             return super.computePowerChargingStringIndication();
         }
         // Stock picks the V2 ids through statusbar/util/KeyguardStringV2, whose methods R8
@@ -431,6 +434,15 @@ public class KeyguardIndicationControllerGoogle extends KeyguardIndicationContro
                     percentage);
         }
         return mContext.getString(chargingId, percentage);
+    }
+
+    private boolean isBatteryInfoEnabled() {
+        return Settings.System.getIntForUser(
+                        mContext.getContentResolver(),
+                        Settings.System.LOCKSCREEN_BATTERY_INFO,
+                        1,
+                        UserHandle.USER_CURRENT)
+                == 1;
     }
 
     private boolean isChargingStringV2Enabled() {

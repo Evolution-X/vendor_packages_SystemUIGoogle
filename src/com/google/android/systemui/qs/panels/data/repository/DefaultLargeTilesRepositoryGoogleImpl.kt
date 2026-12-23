@@ -12,7 +12,7 @@ import com.android.systemui.qs.pipeline.shared.TileSpec
 import com.android.systemui.res.R
 import javax.inject.Inject
 
-/** Default large tiles, always taken from the split internet tile list. */
+/** Default large tiles, taken from the split internet tile list, and our caffeine tile. */
 @SysUISingleton
 class DefaultLargeTilesRepositoryGoogleImpl @Inject constructor(@Main resources: Resources) :
     DefaultLargeTilesRepository {
@@ -20,5 +20,5 @@ class DefaultLargeTilesRepositoryGoogleImpl @Inject constructor(@Main resources:
         resources
             .getStringArray(R.array.quick_settings_large_tiles_default_split)
             .map(TileSpec::create)
-            .toSet()
+            .toSet() + TileSpec.create("caffeine")
 }

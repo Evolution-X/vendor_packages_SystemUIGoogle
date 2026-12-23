@@ -9,6 +9,8 @@ import android.app.assist.AssistContent
 import android.content.Context
 import android.graphics.drawable.BitmapDrawable
 import android.os.Process
+import android.os.UserHandle
+import android.provider.Settings
 import android.util.Log
 import android.widget.Toast
 import com.android.systemui.dagger.qualifiers.Application
@@ -20,6 +22,7 @@ import com.android.systemui.screencapture.record.domain.interactor.ScreenCapture
 import com.android.systemui.screenshot.ActionExecutor
 import com.android.systemui.screenshot.ActionIntentCreator
 import com.android.systemui.screenshot.DefaultScreenshotActions
+import com.android.systemui.screenshot.LensScreenshotReceiver
 import com.android.systemui.screenshot.LogConfig
 import com.android.systemui.screenshot.ScreenshotActionsController
 import com.android.systemui.screenshot.ScreenshotActionsController.Companion.BUTTON_UNINITIALIZED
@@ -90,6 +93,21 @@ constructor(
             AR.string.screenshot_scroll_label,
         )
 
+    private val saveToStorageAppearance =
+        defaultActions.resolveIds(
+            AR.drawable.ic_screenshot_save,
+            null,
+            AR.string.screenshot_save_to_storage_label,
+        )
+    private val isClipboardOnly: Boolean
+        get() =
+            Settings.System.getIntForUser(
+                context.contentResolver,
+                Settings.System.SCREENSHOT_CLIPBOARD_ONLY,
+                0,
+                UserHandle.USER_CURRENT,
+            ) == 1
+
     /** Pearl's ID for the saved screenshot: 0 until Pearl answers, -1 if it failed. */
     private var containerId = 0L
     private var onScrollClick: ScrollClickCallback? = null
@@ -119,8 +137,19 @@ constructor(
             if (defaultActions.hasImageViewer()) {
                 provideActionButton(defaultActions.openButton())
             }
-        } else {
+        } else if (!isClipboardOnly) {
             provideActionButton(defaultActions.editButton())
+        }
+        if (isClipboardOnly) {
+            provideActionButton(
+                ActionButton(saveToStorageAppearance) {
+                    debugLog(LogConfig.DEBUG_ACTIONS) { "Save to storage tapped" }
+                    actionsCallback.saveToStorage()
+                }
+            )
+        }
+        if (LensScreenshotReceiver.isGSAEnabled(context)) {
+            provideActionButton(defaultActions.lensButton())
         }
         fetchRememberButton()
 
@@ -170,16 +199,15 @@ constructor(
     }
 
     override fun setCompletedScreenshot(result: ScreenshotSavedResult) {
-        if (this.result != null) {
-            Log.e(TAG, "Got a second completed screenshot for existing request!")
-            return
-        }
+        // Saving a clipboard only screenshot to storage completes it a second time.
+        val isReplacement = this.result != null
         this.result = result
         if (pearlEnabled) {
             mayContainerAndScreenshotUriReady()
         }
         pendingAction?.also { applicationScope.launch { it.invoke(result) } }
-        if (isCurrentProfile) {
+        pendingAction = null
+        if (isCurrentProfile && !isReplacement) {
             smartActionsProvider.requestSmartActions(request, requestIdString, result) { actions ->
                 actions.forEach { action ->
                     provideActionButton(
