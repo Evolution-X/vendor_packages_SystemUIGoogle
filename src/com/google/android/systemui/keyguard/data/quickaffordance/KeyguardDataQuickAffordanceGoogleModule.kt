@@ -41,10 +41,14 @@ interface KeyguardDataQuickAffordanceGoogleModule {
         fun provideQuickAffordanceConfigs(
             thermometer: ThermometerQuickAffordanceConfig,
             nowPlaying: NowPlayingQuickAffordanceConfig,
+            calendar: CalendarQuickAffordanceConfig,
+            calculator: CalculatorQuickAffordanceConfig,
             blueflax: Lazy<BlueflaxQuickAffordanceConfig>,
         ): Set<KeyguardQuickAffordanceConfig> = buildSet {
             add(thermometer)
             add(nowPlaying)
+            add(calendar)
+            add(calculator)
             if (BlueflaxQuickAffordanceFlag.isEnabled(null)) {
                 add(blueflax.get())
             }
