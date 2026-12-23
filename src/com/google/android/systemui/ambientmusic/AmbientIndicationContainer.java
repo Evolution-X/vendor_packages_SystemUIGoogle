@@ -137,6 +137,7 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
     private LinearLayout mRealTextSet;
     private Drawable mReverseChargingAnimation;
     private CharSequence mReverseChargingMessage;
+    private boolean mShowingLyrics;
     private int mStatusBarState;
     private LinearLayout mTempTextSet;
     private TextView mTempTextView;
@@ -363,6 +364,10 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
         }
     }
 
+    public void setShowingLyrics(boolean showingLyrics) {
+        mShowingLyrics = showingLyrics;
+    }
+
     @Override
     public void onDozingChanged(boolean isDozing) {
         mDozing = isDozing;
@@ -406,7 +411,8 @@ public class AmbientIndicationContainer extends AutoReinflateContainer
     public void onPrimaryMetadataOrStateChanged(MediaMetadata metadata, int state) {
         if (mMediaPlaybackState != state) {
             mMediaPlaybackState = state;
-            if (MediaDataUtils.isPlayingState(state)) {
+            // Playback clears a recognition result, but lyrics are shown because of it.
+            if (MediaDataUtils.isPlayingState(state) && !mShowingLyrics) {
                 setAmbientMusic(null, null, null, 0, false, null, null);
             }
         }
