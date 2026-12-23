@@ -93,7 +93,10 @@ java_defaults {
     ],
     jni_libs: ["libtensorflowlite_jni"],
     use_embedded_native_libs: true,
-    additional_manifests: ["AndroidManifest.xml"],
+    additional_manifests: [
+        "AndroidManifest.xml",
+        "LineageManifest.xml",
+    ],
     resource_dirs: [],
     use_resource_processor: true,
     // Stock stores these uncompressed; it compresses .vocab.
