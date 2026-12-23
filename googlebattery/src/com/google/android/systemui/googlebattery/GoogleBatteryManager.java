@@ -18,9 +18,15 @@ public abstract class GoogleBatteryManager {
     private static final String TAG = "GoogleBatteryManager";
     private static final boolean DEBUG = Log.isLoggable(TAG, Log.DEBUG);
 
+    /** Set when the device doesn't declare the HAL, which can't change until a reboot. */
+    private static volatile boolean sNotDeclared = false;
+
     public static IGoogleBattery initHalInterface(IBinder.DeathRecipient deathRecipient) {
         if (DEBUG) {
             Log.d(TAG, "initHalInterface");
+        }
+        if (sNotDeclared) {
+            return null;
         }
         try {
             IBinder iBinderAllowBlocking =
@@ -28,6 +34,7 @@ public abstract class GoogleBatteryManager {
                             ServiceManager.waitForDeclaredService(
                                     "vendor.google.google_battery.IGoogleBattery/default"));
             if (iBinderAllowBlocking == null) {
+                sNotDeclared = true;
                 return null;
             }
             IGoogleBattery iGoogleBatteryAsInterface =
