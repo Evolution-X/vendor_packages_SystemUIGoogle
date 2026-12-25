@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">انخفضت درجة حرارة الهاتف وعاد إلى العمل بشكل طبيعي.\n\nيمكن أن ترتفع درجة حرارة هاتفك بشدة عند:\n\t• استخدام الأنشطة التي تستهلك طاقة البطارية بشكل كبير، مثل مشاهدة الفيديوهات، وتشغيل الألعاب، والتنقّل\n\t• تنزيل ملفات كبيرة أو تحميلها\n\t• التعرّض لأشعة الشمس المباشرة</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">مزيد من المعلومات</string>
     <string name="post_shutdown_mode_dialog_title">كان هاتفك في وضع الطاقة المنخفضة بسبب ارتفاع درجة حرارته</string>
-    <string name="pulsar_enabled_notification_text">‏يساعدك هاتف Pixel الآن في إدارة حالة البطارية وأدائها على المدى الطويل. ويمكنك إيقاف هذه الميزة من خلال \"الإعدادات\".</string>
+    <string name="pulsar_enabled_notification_text">‏يساعدك هاتف %1$s الآن في إدارة حالة البطارية وأدائها على المدى الطويل. ويمكنك إيقاف هذه الميزة من خلال \"الإعدادات\".</string>
     <string name="pulsar_enabled_notification_title">ميزة \"مساعدة بشأن حالة البطارية\" مفعَّلة</string>
     <string name="pulsar_reminder_notification_text">يمكنك تفعيل ميزة \"مساعدة بشأن حالة البطارية\" لتسهيل إدارة حالة البطارية وأدائها على المدى الطويل</string>
     <string name="pulsar_reminder_notification_title">ميزة \"مساعدة بشأن حالة البطارية\" غير مفعّلة</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">لقد ارتفعت درجة حرارة البطارية لفترة طويلة. وسيتم استئناف الشحن المعتاد عندما تنخفض درجة حرارتها</string>
     <string name="temp_defender_notify_title">تم إيقاف الشحن مؤقتًا لحماية البطارية</string>
     <string name="thermometer_label">ميزان الحرارة</string>
-    <string name="too_hot_label">‏درجة حرارة هاتف Pixel مرتفعة جدًا.</string>
+    <string name="too_hot_label">‏درجة حرارة هاتف %1$s مرتفعة جدًا.</string>
     <string name="undo_action_sounddose">تراجع</string>
     <string name="volume_panel_clear_calling_title">تنقية الصوت</string>
     <string name="volume_panel_device_settings_title">إعدادات الجهاز</string>

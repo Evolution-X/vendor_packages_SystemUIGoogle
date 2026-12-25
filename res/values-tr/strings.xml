@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefonunuz soğudu ve artık normal şekilde çalışıyor.\n\nTelefonunuz şu durumlarda aşırı ısınabilir:\n\t• Video, oyun ve navigasyon gibi pili fazla harcayan etkinlikleri kullanırken\n\t• Büyük dosyalar indirirken veya yüklerken\n\t• Doğrudan güneş ışığı altındayken</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Daha fazla bilgi</string>
     <string name="post_shutdown_mode_dialog_title">Telefonunuz ısındığı için düşük güç modundaydı</string>
-    <string name="pulsar_enabled_notification_text">Pixel artık uzun vadeli pil sağlığını ve performansını yönetmenize yardımcı oluyor. Bu özelliği Ayarlar\'dan kapatabilirsiniz.</string>
+    <string name="pulsar_enabled_notification_text">%1$s artık uzun vadeli pil sağlığını ve performansını yönetmenize yardımcı oluyor. Bu özelliği Ayarlar\'dan kapatabilirsiniz.</string>
     <string name="pulsar_enabled_notification_title">Pil sağlığı yardımı açık</string>
     <string name="pulsar_reminder_notification_text">Uzun vadeli pil sağlığını ve performansını yönetmenize yardımcı olması için pil sağlığı yardımını etkinleştirin</string>
     <string name="pulsar_reminder_notification_title">Pil sağlığı yardımı devre dışı</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Piliniz uzun süre boyunca sıcak kaldı. Piliniz biraz daha soğuduktan sonra normal şarj işlemi devam edecek</string>
     <string name="temp_defender_notify_title">Şarj işlemi, pili korumak için sınırlandırıldı</string>
     <string name="thermometer_label">Termometre</string>
-    <string name="too_hot_label">Pixel çok sıcak</string>
+    <string name="too_hot_label">%1$s çok sıcak</string>
     <string name="undo_action_sounddose">Geri al</string>
     <string name="volume_panel_clear_calling_title">Net Görüşme Sesi</string>
     <string name="volume_panel_device_settings_title">Cihaz Ayarları</string>

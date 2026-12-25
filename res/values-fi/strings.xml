@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Puhelin on jäähtynyt ja toimii taas normaalisti.\n\nPuhelin voi lämmetä liikaa, jos\n\t• käytät paljon akkua kuluttavia ominaisuuksia, kuten videoita, pelejä ja navigointia\n\t• lataat tai lähetät suuria tiedostoja\n\t• se on suorassa auringonvalossa.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Lue lisää</string>
     <string name="post_shutdown_mode_dialog_title">Puhelin oli virransäästötilassa lämpenemisen vuoksi</string>
-    <string name="pulsar_enabled_notification_text">Pixel auttaa nyt ylläpitämään akun pitkäaikaista kuntoa ja suorituskykyä. Voit estää tämän asetuksista.</string>
+    <string name="pulsar_enabled_notification_text">%1$s auttaa nyt ylläpitämään akun pitkäaikaista kuntoa ja suorituskykyä. Voit estää tämän asetuksista.</string>
     <string name="pulsar_enabled_notification_title">Akun kunnon parannus on päällä</string>
     <string name="pulsar_reminder_notification_text">Laita akun kunnon parannus päälle, niin voit ylläpitää akun kuntoa ja suorituskykyä pitkällä aikavälillä.</string>
     <string name="pulsar_reminder_notification_title">Akun kunnon parannus on poissa päältä</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Akku oli lämmin pitkän aikaa. Normaali lataus jatkuu, kun akku on jäähtynyt tarpeeksi</string>
     <string name="temp_defender_notify_title">Latausta on rajoitettu akun suojaamiseksi</string>
     <string name="thermometer_label">Lämpömittari</string>
-    <string name="too_hot_label">Pixel liian kuuma</string>
+    <string name="too_hot_label">%1$s liian kuuma</string>
     <string name="undo_action_sounddose">Kumoa</string>
     <string name="volume_panel_clear_calling_title">Selkeä-ääniset puhelut</string>
     <string name="volume_panel_device_settings_title">Laiteasetukset</string>

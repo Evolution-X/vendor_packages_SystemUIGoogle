@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Lumamig at gumagana na ulit nang normal ang iyong telepono.\n\nPosibleng uminit nang masyado ang iyong telepono kapag:\n\t• Gumagamit ng mga aktibidad na malakas sa baterya tulad ng video, gaming, at navigation\n\t• Nagda-download o nag-a-upload ng malalaking file\n\t• Nasa direktang sikat ng araw</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Matuto pa</string>
     <string name="post_shutdown_mode_dialog_title">Nasa low power mode ang iyong telepono dahil sa init</string>
-    <string name="pulsar_enabled_notification_text">Tumutulong na ngayon ang Pixel sa pamamahala ng pangmatagalang tagal at performance ng iyong baterya. Puwede mo itong i-off sa Mga Setting.</string>
+    <string name="pulsar_enabled_notification_text">Tumutulong na ngayon ang %1$s sa pamamahala ng pangmatagalang tagal at performance ng iyong baterya. Puwede mo itong i-off sa Mga Setting.</string>
     <string name="pulsar_enabled_notification_title">Naka-on ang tulong sa tagal ng baterya</string>
     <string name="pulsar_reminder_notification_text">I-on ang tulong sa tagal ng baterya para makatulong na pamahalaan ang pangmatagalang kalusugan at performance ng iyong baterya</string>
     <string name="pulsar_reminder_notification_title">Naka-off ang tulong sa tagal ng baterya</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Mainit ang iyong baterya sa loob ng mahabang panahon. Magpapatuloy ang normal na pag-charge kapag lumamig na ang iyong baterya</string>
     <string name="temp_defender_notify_title">Limitado ang pag-charge para protektahan ang baterya</string>
     <string name="thermometer_label">Thermometer</string>
-    <string name="too_hot_label">Masyadong mainit ang pixel</string>
+    <string name="too_hot_label">Masyadong mainit ang %1$s</string>
     <string name="undo_action_sounddose">I-undo</string>
     <string name="volume_panel_clear_calling_title">Malinaw na Pagtawag</string>
     <string name="volume_panel_device_settings_title">Mga Setting ng Device</string>

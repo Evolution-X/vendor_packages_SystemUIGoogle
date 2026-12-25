@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Тэлефон астыў і цяпер працуе ў звычайным рэжыме.\n\nТэлефон можа перагравацца ў наступных выпадках:\n\t• падчас выканання дзеянняў, якія хутка расходуюць зарад акумулятара, такіх як прагляд відэа, гульні і выкарыстанне праграм навігацыі;\n\t• пры спампоўванні або запампоўванні файлаў вялікага памеру;\n\t• калі на тэлефон уздзейнічаюць прамыя сонечныя прамяні.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Даведацца больш</string>
     <string name="post_shutdown_mode_dialog_title">Тэлефон перагрэўся і знаходзіўся ў рэжыме эканоміі зараду</string>
-    <string name="pulsar_enabled_notification_text">Цяпер тэлефон Pixel дапамагае кіраваць станам і прадукцыйнасцю акумулятара ў доўгатэрміновай перспектыве. Гэту функцыю можна адключыць у наладах.</string>
+    <string name="pulsar_enabled_notification_text">Цяпер тэлефон %1$s дапамагае кіраваць станам і прадукцыйнасцю акумулятара ў доўгатэрміновай перспектыве. Гэту функцыю можна адключыць у наладах.</string>
     <string name="pulsar_enabled_notification_title">Дапамога па стане акумулятара ўключана</string>
     <string name="pulsar_reminder_notification_text">Уключыце дапамогу па стане акумулятара, каб забяспечыць аптымальны стан і прадукцыйнасць акумулятара ў доўгатэрміновай перспектыве.</string>
     <string name="pulsar_reminder_notification_title">Дапамога па стане акумулятара выключана</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Акумулятар заставаўся нагрэтым працяглы перыяд часу. Зарадка прадоўжыцца ў звычайным рэжыме, калі акумулятар астыне.</string>
     <string name="temp_defender_notify_title">Зарадка абмежавана, каб абараніць акумулятар</string>
     <string name="thermometer_label">Тэрмометр</string>
-    <string name="too_hot_label">Прылада Pixel перагрэлася</string>
+    <string name="too_hot_label">Прылада %1$s перагрэлася</string>
     <string name="undo_action_sounddose">Адрабіць</string>
     <string name="volume_panel_clear_calling_title">Паляпшэнне якасці гуку</string>
     <string name="volume_panel_device_settings_title">Налады прылады</string>

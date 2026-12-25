@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Jou foon het afgekoel en loop nou weer normaal.\n\nJou foon kan te warm raak wanneer:\n\t• Jy battery-intensiewe aktiwiteite soos video, speletjies en navigasie gebruik\n\t• Jy groot lêers op- en aflaai\n\t• In direkte sonlig</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Kry meer inligting</string>
     <string name="post_shutdown_mode_dialog_title">Jou foon was in ’n lae kragmodus weens hitte</string>
-    <string name="pulsar_enabled_notification_text">Pixel help nou om jou battery se langtermyngesondheid en -werkverrigting te bestuur. Jy kan dit in Instellings afskakel.</string>
+    <string name="pulsar_enabled_notification_text">%1$s help nou om jou battery se langtermyngesondheid en -werkverrigting te bestuur. Jy kan dit in Instellings afskakel.</string>
     <string name="pulsar_enabled_notification_title">Hulp Met Batterygesondheid is aan</string>
     <string name="pulsar_reminder_notification_text">Skakel batterygesondheidbystand aan om jou battery se langtermyngesondheid en werkverrigting te help bestuur</string>
     <string name="pulsar_reminder_notification_title">Batterygesondheidbystand is af</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Jou battery was vir ’n lang tydperk warm. Die gewone laaiproses sal hervat sodra jou battery verder afgekoel het</string>
     <string name="temp_defender_notify_title">Die laaiproses is beperk om die battery te beskerm</string>
     <string name="thermometer_label">Termometer</string>
-    <string name="too_hot_label">Pixel is te warm</string>
+    <string name="too_hot_label">%1$s is te warm</string>
     <string name="undo_action_sounddose">Ontdoen</string>
     <string name="volume_panel_clear_calling_title">Oproepduidelikheid</string>
     <string name="volume_panel_device_settings_title">Toestelinstellings</string>

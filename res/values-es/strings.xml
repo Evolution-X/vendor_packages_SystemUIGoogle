@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Ya se ha enfriado y vuelve a funcionar con normalidad.\n\nTu teléfono puede calentarse demasiado cuando:\n\t• Haces cosas que consumen mucha batería, como ver vídeos, jugar y navegar\n\t• Descargas o subes archivos de gran tamaño\n\t• Le da el sol directamente</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Más información</string>
     <string name="post_shutdown_mode_dialog_title">Tu teléfono estaba en modo de bajo consumo porque se sobrecalentó</string>
-    <string name="pulsar_enabled_notification_text">Pixel ahora te ayuda a gestionar el estado y el rendimiento de la batería a largo plazo. Puedes desactivarlo en Ajustes.</string>
+    <string name="pulsar_enabled_notification_text">%1$s ahora te ayuda a gestionar el estado y el rendimiento de la batería a largo plazo. Puedes desactivarlo en Ajustes.</string>
     <string name="pulsar_enabled_notification_title">La asistencia para la conservación de la batería está activada</string>
     <string name="pulsar_reminder_notification_text">Activa la asistencia para la conservación de la batería para gestionar el estado y el rendimiento de la batería a largo plazo</string>
     <string name="pulsar_reminder_notification_title">La asistencia para la conservación de la batería está desactivada</string>

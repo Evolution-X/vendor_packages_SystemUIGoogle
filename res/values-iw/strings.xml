@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">הוא כבר התקרר ועכשיו הכול פועל כרגיל.\n\nסיבות להתחממות יתר:\n\t• משתמשים בו לפעילויות שמכבידות על הסוללה, כמו צפייה בסרטונים, גיימינג וניווט\n\t• מורידים או מעלים קבצים גדולים\n\t• הוא חשוף לאור שמש ישיר</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">מידע נוסף</string>
     <string name="post_shutdown_mode_dialog_title">הטלפון התחמם ולכן עבר למצב חיסכון בסוללה</string>
-    <string name="pulsar_enabled_notification_text">‏עכשיו Pixel עוזר לך לשמור על התקינות והביצועים של הסוללה לאורך זמן. אפשר להשבית את התכונה הזו בהגדרות.</string>
+    <string name="pulsar_enabled_notification_text">‏עכשיו %1$s עוזר לך לשמור על התקינות והביצועים של הסוללה לאורך זמן. אפשר להשבית את התכונה הזו בהגדרות.</string>
     <string name="pulsar_enabled_notification_title">הסיוע לתקינות הסוללה פועל</string>
     <string name="pulsar_reminder_notification_text">כדי לשמור על התקינות והביצועים של הסוללה לאורך זמן, צריך להפעיל את התכונה \"עזרה בנושא תקינות הסוללה\".</string>
     <string name="pulsar_reminder_notification_title">התכונה \"עזרה בנושא תקינות הסוללה\" מושבתת</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">הסוללה הייתה חמה במשך זמן רב. הטעינה הרגילה תתחדש כשהסוללה תתקרר עוד יותר</string>
     <string name="temp_defender_notify_title">הטעינה מוגבלת כדי להגן על הסוללה</string>
     <string name="thermometer_label">מדחום</string>
-    <string name="too_hot_label">‏מכשיר ה-Pixel התחמם יותר מדי</string>
+    <string name="too_hot_label">‏מכשיר ה-%1$s התחמם יותר מדי</string>
     <string name="undo_action_sounddose">ביטול</string>
     <string name="volume_panel_clear_calling_title">שיחה בלי רעשי רקע</string>
     <string name="volume_panel_device_settings_title">הגדרות המכשיר</string>

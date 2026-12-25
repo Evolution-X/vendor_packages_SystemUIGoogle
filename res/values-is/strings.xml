@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Síminn þinn kólnaði og virkar nú sem skyldi.\n\nSíminn getur ofhitnað þegar þú:\n\t• Gerir hluti sem ganga mikið á rafhlöðuna, s.s. horfir á vídeó, spilar leiki og færð leiðsögn\n\t• Sækir eða hleður upp stórum skrám\n\t• Ert með hann í beinu sólarljósi</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Nánar</string>
     <string name="post_shutdown_mode_dialog_title">Kveikt var á orkusparnaðarstillingu í símanum sökum hita</string>
-    <string name="pulsar_enabled_notification_text">Pixel hjálpar þér nú að fínstilla langtímaástand og -afköst rafhlöðunnar. Þú getur slökkt á þessu í stillingunum.</string>
+    <string name="pulsar_enabled_notification_text">%1$s hjálpar þér nú að fínstilla langtímaástand og -afköst rafhlöðunnar. Þú getur slökkt á þessu í stillingunum.</string>
     <string name="pulsar_enabled_notification_title">Kveikt er á rafhlöðuaðstoð</string>
     <string name="pulsar_reminder_notification_text">Kveiktu á rafhlöðuaðstoð til að fá hjálp við að fínstilla langtímaástand og -afköst rafhlöðunnar þinnar.</string>
     <string name="pulsar_reminder_notification_title">Slökkt er á rafhlöðuaðstoð</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Rafhlaðan var heit í langan tíma. Venjuleg hleðsla heldur áfram þegar rafhlaðan hefur kólnað meira</string>
     <string name="temp_defender_notify_title">Hleðsla er takmörkuð til að vernda rafhlöðuna</string>
     <string name="thermometer_label">Hitamælir</string>
-    <string name="too_hot_label">Pixel er of heitur</string>
+    <string name="too_hot_label">%1$s er of heitur</string>
     <string name="undo_action_sounddose">Afturkalla</string>
     <string name="volume_panel_clear_calling_title">Skýrt símtal</string>
     <string name="volume_panel_device_settings_title">Stillingar tækis</string>

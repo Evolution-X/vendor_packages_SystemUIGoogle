@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">మీ ఫోన్ చల్లబడింది, మళ్ళీ ఎప్పటిలాగే పని చేస్తోంది.\n\nఈ సందర్భాలలో మీ ఫోన్ చాలా వేడెక్కవచ్చు:\n\t• వీడియో, గేమింగ్, నావిగేషన్ వంటి బ్యాటరీ-ఇంటెన్సివ్ యాక్టివిటీలను ఉపయోగించడం\n\t• పెద్ద ఫైళ్ళను డౌన్‌లోడ్ చేయడం లేదా అప్‌లోడ్ చేయడం\n\t• నేరుగా ఎండలో పెట్టడం</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">మరింత తెలుసుకోండి</string>
     <string name="post_shutdown_mode_dialog_title">వేడి కారణంగా మీ ఫోన్ తక్కువ పవర్ మోడ్‌లో ఉంది</string>
-    <string name="pulsar_enabled_notification_text">Pixel ఇప్పుడు మీ బ్యాటరీ దీర్ఘకాలిక స్థితిని, పనితీరును మేనేజ్ చేయడంలో సహాయపడుతుంది. మీరు దీన్ని సెట్టింగ్‌లలో ఆఫ్ చేయవచ్చు.</string>
+    <string name="pulsar_enabled_notification_text">%1$s ఇప్పుడు మీ బ్యాటరీ దీర్ఘకాలిక స్థితిని, పనితీరును మేనేజ్ చేయడంలో సహాయపడుతుంది. మీరు దీన్ని సెట్టింగ్‌లలో ఆఫ్ చేయవచ్చు.</string>
     <string name="pulsar_enabled_notification_title">బ్యాటరీ స్థితి సహాయం ఆన్‌లో ఉంది</string>
     <string name="pulsar_reminder_notification_text">మీ బ్యాటరీ దీర్ఘకాలిక స్థితిని, పనితీరును మేనేజ్ చేయడంలో సహాయపడటానికి బ్యాటరీ స్థితి సహాయాన్ని ఆన్ చేయండి</string>
     <string name="pulsar_reminder_notification_title">బ్యాటరీ స్థితి సహాయం ఆఫ్‌లో ఉంది</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">మీ బ్యాటరీ చాలా సమయం నుండి వెచ్చగా ఉంది. మీ బ్యాటరీ మరింత చల్లబడిన తర్వాత సాధారణ ఛార్జింగ్ తిరిగి ప్రారంభమవుతుంది</string>
     <string name="temp_defender_notify_title">బ్యాటరీని రక్షించడానికి ఛార్జింగ్‌ను పరిమితం చేశారు</string>
     <string name="thermometer_label">థర్మామీటర్</string>
-    <string name="too_hot_label">Pixel చాలా వేడిగా ఉంది</string>
+    <string name="too_hot_label">%1$s చాలా వేడిగా ఉంది</string>
     <string name="undo_action_sounddose">చర్య రద్దు చేయండి</string>
     <string name="volume_panel_clear_calling_title">క్లియర్ కాలింగ్</string>
     <string name="volume_panel_device_settings_title">డివైజ్ సెట్టింగ్స్</string>

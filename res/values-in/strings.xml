@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Ponsel telah mendingin dan berfungsi normal kembali.\n\nPonsel dapat menjadi terlalu panas saat:\n\t• Menjalankan aktivitas yang menghabiskan daya baterai seperti video, game, dan navigasi\n\t• Mendownload atau mengupload file besar\n\t• Terpapar sinar matahari langsung</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Pelajari lebih lanjut</string>
     <string name="post_shutdown_mode_dialog_title">Ponsel Anda dalam mode daya rendah karena panas</string>
-    <string name="pulsar_enabled_notification_text">Pixel kini membantu mengelola kesehatan dan performa jangka panjang baterai Anda. Anda dapat menonaktifkannya di Setelan.</string>
+    <string name="pulsar_enabled_notification_text">%1$s kini membantu mengelola kesehatan dan performa jangka panjang baterai Anda. Anda dapat menonaktifkannya di Setelan.</string>
     <string name="pulsar_enabled_notification_title">Bantuan kesehatan baterai aktif</string>
     <string name="pulsar_reminder_notification_text">Aktifkan bantuan kesehatan baterai untuk membantu mengelola kesehatan dan performa jangka panjang baterai Anda</string>
     <string name="pulsar_reminder_notification_title">Bantuan kesehatan baterai nonaktif</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Suhu baterai Anda tinggi dalam waktu yang lama. Pengisian daya normal akan dilanjutkan setelah suhu baterai turun</string>
     <string name="temp_defender_notify_title">Pengisian daya dibatasi untuk melindungi baterai</string>
     <string name="thermometer_label">Termometer</string>
-    <string name="too_hot_label">Pixel terlalu panas</string>
+    <string name="too_hot_label">%1$s terlalu panas</string>
     <string name="undo_action_sounddose">Urungkan</string>
     <string name="volume_panel_clear_calling_title">Panggilan Jernih</string>
     <string name="volume_panel_device_settings_title">Setelan Perangkat</string>

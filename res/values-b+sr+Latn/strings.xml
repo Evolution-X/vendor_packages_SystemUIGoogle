@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefon se ohladio i ponovo radi normalno.\n\nTelefon može da se pregreje:\n\t• kada obavljate radnje koje troše puno baterije, kao što su radnje u vezi sa videom, igrama i navigacijom\n\t• kada preuzimate ili otpremate velike fajlove\n\t• kada je izložen direktnoj sunčevoj svetlosti</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Saznajte više</string>
     <string name="post_shutdown_mode_dialog_title">Telefon je bio u režimu smanjene potrošnje energije zbog pregrevanja</string>
-    <string name="pulsar_enabled_notification_text">Pixel sada pomaže u upravljanju dugoročnim stanjem i performansama baterije. To možete da isključite u Podešavanjima.</string>
+    <string name="pulsar_enabled_notification_text">%1$s sada pomaže u upravljanju dugoročnim stanjem i performansama baterije. To možete da isključite u Podešavanjima.</string>
     <string name="pulsar_enabled_notification_title">Pomoć u vezi sa stanjem baterije je uključena</string>
     <string name="pulsar_reminder_notification_text">Uključite pomoć u vezi sa stanjem baterije da biste lakše upravljali dugoročnim stanjem i performansama baterije</string>
     <string name="pulsar_reminder_notification_title">Pomoć u vezi sa stanjem baterije je isključena</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Baterija je bila topla duže vreme. Normalno punjenje će se nastaviti kada se baterija dodatno ohladi</string>
     <string name="temp_defender_notify_title">Punjenje je ograničeno da bi se zaštitila baterija</string>
     <string name="thermometer_label">Termometar</string>
-    <string name="too_hot_label">Pixel je previše zagrejan</string>
+    <string name="too_hot_label">%1$s je previše zagrejan</string>
     <string name="undo_action_sounddose">Opozovi</string>
     <string name="volume_panel_clear_calling_title">Razgovetni pozivi</string>
     <string name="volume_panel_device_settings_title">Podešavanja uređaja</string>

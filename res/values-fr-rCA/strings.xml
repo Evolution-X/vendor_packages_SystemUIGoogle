@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Votre téléphone a refroidi et fonctionne de nouveau normalement.\n\nVotre téléphone peut surchauffer lorsque :\n\t• vos activités nécessitent une utilisation intense de la pile, comme pour les vidéos, les jeux et la navigation;\n\t• vous téléchargez ou téléversez des fichiers volumineux;\n\t• l\'appareil est placé en plein soleil.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">En savoir plus</string>
     <string name="post_shutdown_mode_dialog_title">Votre téléphone était en mode Économie d\'énergie en raison de la chaleur</string>
-    <string name="pulsar_enabled_notification_text">Le Pixel aide désormais à gérer la santé et les performances à long terme de votre pile. Vous pouvez désactiver cette option dans les paramètres.</string>
+    <string name="pulsar_enabled_notification_text">Le %1$s aide désormais à gérer la santé et les performances à long terme de votre pile. Vous pouvez désactiver cette option dans les paramètres.</string>
     <string name="pulsar_enabled_notification_title">L\'assistance à l\'état de santé de la pile est activée</string>
     <string name="pulsar_reminder_notification_text">Activez l\'assistance à l\'état de santé de la pile pour vous aider à gérer la santé et les performances à long terme de votre pile</string>
     <string name="pulsar_reminder_notification_title">L\'assistance à l\'état de santé de la pile est désactivée</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Votre pile est restée chaude pendant une période prolongée. La recharge normale reprendra une fois que votre pile aura refroidi davantage</string>
     <string name="temp_defender_notify_title">La recharge est limitée pour protéger la pile</string>
     <string name="thermometer_label">Thermomètre</string>
-    <string name="too_hot_label">Le Pixel surchauffe</string>
+    <string name="too_hot_label">Le %1$s surchauffe</string>
     <string name="undo_action_sounddose">Annuler</string>
     <string name="volume_panel_clear_calling_title">Appels clairs</string>
     <string name="volume_panel_device_settings_title">Paramètres de l\'appareil</string>

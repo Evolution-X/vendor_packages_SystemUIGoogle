@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Temperatura telefonu spadła i znów działa on normalnie.\n\nTemperatura telefonu może wzrastać, gdy:\n\t• znacznie obciążasz baterię, na przykład oglądając filmy, grając czy korzystając z nawigacji;\n\t• pobierasz lub przesyłasz duże pliki;\n\t• urządzenie jest wystawione na słońce.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Więcej informacji</string>
     <string name="post_shutdown_mode_dialog_title">Telefon działał w trybie oszczędzania baterii z powodu przegrzania</string>
-    <string name="pulsar_enabled_notification_text">Pixel pomaga teraz zarządzać stanem i wydajnością baterii w ujęciu długoterminowym. Możesz to wyłączyć w Ustawieniach.</string>
+    <string name="pulsar_enabled_notification_text">%1$s pomaga teraz zarządzać stanem i wydajnością baterii w ujęciu długoterminowym. Możesz to wyłączyć w Ustawieniach.</string>
     <string name="pulsar_enabled_notification_title">Włączono zarządzanie stanem baterii</string>
     <string name="pulsar_reminder_notification_text">Włącz zarządzanie stanem baterii, aby sterować nim i wydajnością w ujęciu długoterminowym.</string>
     <string name="pulsar_reminder_notification_title">Wyłączono zarządzanie stanem baterii</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Bateria była ciepła przez dłuższy czas. Normalne ładowanie zostanie wznowione, gdy schłodzi się ona jeszcze bardziej</string>
     <string name="temp_defender_notify_title">Ładowanie jest ograniczone w celu ochrony baterii</string>
     <string name="thermometer_label">Termometr</string>
-    <string name="too_hot_label">Pixel za bardzo się nagrzał</string>
+    <string name="too_hot_label">%1$s za bardzo się nagrzał</string>
     <string name="undo_action_sounddose">Cofnij</string>
     <string name="volume_panel_clear_calling_title">Połączenie z czystym dźwiękiem</string>
     <string name="volume_panel_device_settings_title">Ustawienia urządzenia</string>

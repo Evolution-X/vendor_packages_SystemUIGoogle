@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">ଆପଣଙ୍କ ଫୋନ ଥଣ୍ଡା ହୋଇଯାଇଛି ଏବଂ ପୁଣି ସାଧାରଣ ଭାବେ ଚାଲୁଛି।\n\nଏହି ସମୟରେ ଆପଣଙ୍କ ଫୋନ ଅତ୍ୟଧିକ ଗରମ ହୋଇପାରେ:\n\t• ଭିଡିଓ, ଗେମିଂ ଏବଂ ନାଭିଗେସନ ପରି ବେଟେରୀ-ଇଣ୍ଟେନସିଭ କାର୍ଯ୍ୟକଳାପ ବ୍ୟବହାର କରିଲେ\n\t• ବଡ଼ ଫାଇଲ ଡାଉନଲୋଡ କିମ୍ବା ଅପଲୋଡ କଲେ\n\t• ସିଧାସଳଖ ସୂର୍ଯ୍ୟ କିରଣରେ ରଖିଲେ</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">ଅଧିକ ଜାଣନ୍ତୁ</string>
     <string name="post_shutdown_mode_dialog_title">ଗରମ ହେବା ଯୋଗୁଁ ଆପଣଙ୍କ ଫୋନଟି କମ ପାୱାର ମୋଡରେ ଅଛି</string>
-    <string name="pulsar_enabled_notification_text">Pixel ବର୍ତ୍ତମାନ ଆପଣଙ୍କ ବେଟେରୀର ଦୀର୍ଘକାଳୀନ ହେଲ୍ଥ ଏବଂ ପରଫରମାନ୍ସ ପରିଚାଳନା କରିବାରେ ସାହାଯ୍ୟ କରୁଛି। ଆପଣ ସେଟିଂସରେ ଏହାକୁ ବନ୍ଦ କରିପାରିବେ।</string>
+    <string name="pulsar_enabled_notification_text">%1$s ବର୍ତ୍ତମାନ ଆପଣଙ୍କ ବେଟେରୀର ଦୀର୍ଘକାଳୀନ ହେଲ୍ଥ ଏବଂ ପରଫରମାନ୍ସ ପରିଚାଳନା କରିବାରେ ସାହାଯ୍ୟ କରୁଛି। ଆପଣ ସେଟିଂସରେ ଏହାକୁ ବନ୍ଦ କରିପାରିବେ।</string>
     <string name="pulsar_enabled_notification_title">ବେଟେରୀ ହେଲ୍ଥ ସହାୟତା ଚାଲୁ ଅଛି</string>
     <string name="pulsar_reminder_notification_text">ଆପଣଙ୍କ ବେଟେରୀର ଦୀର୍ଘକାଳୀନ ହେଲ୍ଥ ଏବଂ ପରଫରମାନ୍ସ ପରିଚାଳନା କରିବାରେ ସାହାଯ୍ୟ କରିବା ପାଇଁ ବେଟେରୀ ହେଲ୍ଥ ସହାୟତା ଚାଲୁ କରନ୍ତୁ</string>
     <string name="pulsar_reminder_notification_title">ବେଟେରୀ ହେଲ୍ଥ ସହାୟତା ବନ୍ଦ ଅଛି</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">ଆପଣଙ୍କ ବେଟେରୀ ଅଧିକ ସମୟ ପର୍ଯ୍ୟନ୍ତ ଗରମ ଥିଲା। ଆପଣଙ୍କ ବେଟେରୀ ଆହୁରି ଥଣ୍ଡା ହେବା ପରେ ସ୍ୱାଭାବିକ ଚାର୍ଜିଂ ରିଜ୍ୟୁମ ହେବ</string>
     <string name="temp_defender_notify_title">ବେଟେରୀକୁ ସୁରକ୍ଷିତ ରଖିବା ପାଇଁ ଚାର୍ଜିଂ ସୀମିତ ଅଛି</string>
     <string name="thermometer_label">ଥର୍ମୋମିଟର</string>
-    <string name="too_hot_label">Pixel ବହୁତ ଗରମ ହୋଇଛି</string>
+    <string name="too_hot_label">%1$s ବହୁତ ଗରମ ହୋଇଛି</string>
     <string name="undo_action_sounddose">ଅନଡୁ କରନ୍ତୁ</string>
     <string name="volume_panel_clear_calling_title">କ୍ଲିଅର କଲିଂ</string>
     <string name="volume_panel_device_settings_title">ଡିଭାଇସ ସେଟିଂସ</string>

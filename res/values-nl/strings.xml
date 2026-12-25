@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Je telefoon is afgekoeld en werkt weer normaal.\n\nJe telefoon kan in de volgende gevallen te warm worden:\n\t• Je voert activiteiten uit die veel batterijlading verbruiken, zoals video\'s bekijken, games spelen en navigeren\n\t• Je downloadt of uploadt grote bestanden\n\t• In direct zonlicht</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Meer informatie</string>
     <string name="post_shutdown_mode_dialog_title">Je telefoon stond in een energiebesparingsmodus vanwege de warmte</string>
-    <string name="pulsar_enabled_notification_text">De Pixel helpt nu om de conditie en prestaties van je batterij op de lange termijn te beheren. Je kunt dit uitzetten via Instellingen.</string>
+    <string name="pulsar_enabled_notification_text">De %1$s helpt nu om de conditie en prestaties van je batterij op de lange termijn te beheren. Je kunt dit uitzetten via Instellingen.</string>
     <string name="pulsar_enabled_notification_title">Hulp bij batterijconditie staat aan</string>
     <string name="pulsar_reminder_notification_text">Zet de functie Hulp bij batterijconditie aan om de conditie en prestaties van je batterij op de lange termijn te beheren</string>
     <string name="pulsar_reminder_notification_title">Hulp bij batterijconditie staat uit</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Je batterij is langere tijd warm geweest. Normaal opladen wordt hervat als je batterij verder is afgekoeld</string>
     <string name="temp_defender_notify_title">Opladen is beperkt om de batterij te beschermen</string>
     <string name="thermometer_label">Thermometer</string>
-    <string name="too_hot_label">Pixel te heet</string>
+    <string name="too_hot_label">%1$s te heet</string>
     <string name="undo_action_sounddose">Ongedaan maken</string>
     <string name="volume_panel_clear_calling_title">Helder gespreksgeluid</string>
     <string name="volume_panel_device_settings_title">Apparaatinstellingen</string>

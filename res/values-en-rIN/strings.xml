@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Your phone has cooled down and is running normally again.\n\nYour phone can get too warm when:\n\t• Using battery-intensive activities like video, gaming and navigation\n\t• Downloading or uploading large files\n\t• In direct sunlight</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Learn more</string>
     <string name="post_shutdown_mode_dialog_title">Your phone was in a low power mode due to heat</string>
-    <string name="pulsar_enabled_notification_text">Pixel is now helping to manage your battery\'s long-term health and performance. You can turn this off in Settings.</string>
+    <string name="pulsar_enabled_notification_text">%1$s is now helping to manage your battery\'s long-term health and performance. You can turn this off in Settings.</string>
     <string name="pulsar_enabled_notification_title">Battery health assistance is on</string>
     <string name="pulsar_reminder_notification_text">Turn on battery health assistance to help manage your battery\'s long-term health and performance</string>
     <string name="pulsar_reminder_notification_title">Battery health assistance is off</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Your battery was warm for an extended period. Normal charging will resume once your battery has cooled down further</string>
     <string name="temp_defender_notify_title">Charging has been limited to protect battery</string>
     <string name="thermometer_label">Thermometer</string>
-    <string name="too_hot_label">Pixel too hot</string>
+    <string name="too_hot_label">%1$s too hot</string>
     <string name="undo_action_sounddose">Undo</string>
     <string name="volume_panel_clear_calling_title">Clear Calling</string>
     <string name="volume_panel_device_settings_title">Device settings</string>

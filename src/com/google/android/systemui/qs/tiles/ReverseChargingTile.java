@@ -223,7 +223,10 @@ public class ReverseChargingTile extends QSTileImpl<QSTile.BooleanState>
         state.expandedAccessibilityClassName = Switch.class.getName();
         String secondaryLabel;
         if (mOverHeat) {
-            secondaryLabel = mContext.getString(R.string.too_hot_label);
+            secondaryLabel =
+                    mContext.getString(
+                            R.string.too_hot_label,
+                            com.google.android.systemui.power.PowerUtils.getDeviceName());
         } else if (mPowerSave) {
             secondaryLabel =
                     mContext.getString(

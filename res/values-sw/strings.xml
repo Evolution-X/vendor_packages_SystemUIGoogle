@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Simu yako imepoa na inafanya kazi kama kawaida tena.\n\nSimu yako inaweza kuwa na joto jingi ikiwa:\n\t• Unafanya shughuli zinazotumia chaji nyingi kama vile kucheza video, michezo na uelekezaji wa safari kwenye ramani\n\t• Kupakia au kupakua faili kubwa\n\t• Inapigwa na jua moja kwa moja</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Pata maelezo zaidi</string>
     <string name="post_shutdown_mode_dialog_title">Simu yako ilikuwa katika hali ya kutumia kiasi kidogo cha chaji kutokana na joto</string>
-    <string name="pulsar_enabled_notification_text">Sasa Pixel inasaidia kudhibiti utendaji na muda wa kudumu wa betri yako. Unaweza kuzima hali hii katika Mipangilio.</string>
+    <string name="pulsar_enabled_notification_text">Sasa %1$s inasaidia kudhibiti utendaji na muda wa kudumu wa betri yako. Unaweza kuzima hali hii katika Mipangilio.</string>
     <string name="pulsar_enabled_notification_title">Umewasha kisaidizi cha kudumu kwa betri</string>
     <string name="pulsar_reminder_notification_text">Washa kisaidizi cha kudumu kwa betri ili kikusaidia kudhibiti utendaji na muda wa kudumu kwa betri yako</string>
     <string name="pulsar_reminder_notification_title">Kipengele cha kisaidizi cha kudumu kwa betri kimezima</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Betri yako ilikuwa na joto kwa muda mrefu. Itaendelea kuchaji kama kawaida betri ikishapunguza joto zaidi</string>
     <string name="temp_defender_notify_title">Tumeweka kikomo cha kuchaji ili kulinda betri yako</string>
     <string name="thermometer_label">Kipimajoto</string>
-    <string name="too_hot_label">Pixel ina joto jingi</string>
+    <string name="too_hot_label">%1$s ina joto jingi</string>
     <string name="undo_action_sounddose">Tendua</string>
     <string name="volume_panel_clear_calling_title">Usikivu Murua</string>
     <string name="volume_panel_device_settings_title">Mipangilio ya Kifaa</string>

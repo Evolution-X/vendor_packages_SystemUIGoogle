@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Телефонот се излади и повторно функционира нормално.\n\nТелефонот може да стане премногу топол во следниве случаи:\n\t• Користење активности што трошат многу батерија како видео, гејминг и навигација\n\t• Преземање или прикачување големи датотеки\n\t• Директна сончева светлина</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Дознајте повеќе</string>
     <string name="post_shutdown_mode_dialog_title">Телефонот е во режим „Штедач на батерија“ поради топлина</string>
-    <string name="pulsar_enabled_notification_text">Отсега Pixel помага при управувањето со долгорочната состојба и изведба на вашата батерија. Ова може да се исклучи во „Поставки“.</string>
+    <string name="pulsar_enabled_notification_text">Отсега %1$s помага при управувањето со долгорочната состојба и изведба на вашата батерија. Ова може да се исклучи во „Поставки“.</string>
     <string name="pulsar_enabled_notification_title">„Помош за состојбата на батеријата“ е вклучена</string>
     <string name="pulsar_reminder_notification_text">Вклучете „Помош за состојбата на батеријата“ за да ви помогне при управувањето со долгорочната состојба и изведба</string>
     <string name="pulsar_reminder_notification_title">„Помош за состојбата на батеријата“ е исклучена</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Вашата батерија беше топла подолг период. Нормалното полнење ќе продолжи откако батеријата ќе се излади дополнително</string>
     <string name="temp_defender_notify_title">Полнењето е ограничено за да се заштити батеријата</string>
     <string name="thermometer_label">Термометар</string>
-    <string name="too_hot_label">Pixel е премногу загреан</string>
+    <string name="too_hot_label">%1$s е премногу загреан</string>
     <string name="undo_action_sounddose">Врати</string>
     <string name="volume_panel_clear_calling_title">Јасни повици</string>
     <string name="volume_panel_device_settings_title">Поставки за уредот</string>

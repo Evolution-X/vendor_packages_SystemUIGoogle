@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">आपका फ़ोन ठंडा हो गया है और फिर से सामान्य तरीके से काम कर रहा है.\n\nआपका फ़ोन इन स्थितियों में बहुत गर्म हो सकता है:\n\t• बैटरी ज़्यादा खर्च करने वाली गतिविधियां करने पर, जैसे कि वीडियो देखना, गेम खेलना, और नेविगेशन करना\n\t• बड़ी फ़ाइलें डाउनलोड या अपलोड करना\n\t• उसे सीधी धूप में रखना</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">ज़्यादा जानें</string>
     <string name="post_shutdown_mode_dialog_title">गर्म होने की वजह से, आपका फ़ोन कम पावर वाले मोड में था</string>
-    <string name="pulsar_enabled_notification_text">Pixel से अब अपने डिवाइस की बैटरी की परफ़ॉर्मेंस और लाइफ़ को लंबे समय तक बेहतर रखा जा सकता है. इस सुविधा को सेटिंग में जाकर बंद किया जा सकता है.</string>
+    <string name="pulsar_enabled_notification_text">%1$s से अब अपने डिवाइस की बैटरी की परफ़ॉर्मेंस और लाइफ़ को लंबे समय तक बेहतर रखा जा सकता है. इस सुविधा को सेटिंग में जाकर बंद किया जा सकता है.</string>
     <string name="pulsar_enabled_notification_title">बैटरी की परफ़ॉर्मेंस को बेहतर बनाने की सुविधा चालू है</string>
     <string name="pulsar_reminder_notification_text">बैटरी की परफ़ॉर्मेंस बेहतर करने की सुविधा चालू करें, ताकि बैटरी की परफ़ॉर्मेंस को लंबे समय तक बेहतर किया जा सके</string>
     <string name="pulsar_reminder_notification_title">बैटरी की परफ़ॉर्मेंस को बेहतर करने की सुविधा बंद है</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">आपके डिवाइस की बैटरी लंबे समय तक गर्म थी. बैटरी का तापमान कम होने पर, चार्जिंग सामान्य तरीके से फिर चालू हो जाएगी</string>
     <string name="temp_defender_notify_title">बैटरी को सुरक्षित रखने के लिए, चार्जिंग बंद कर दी गई है</string>
     <string name="thermometer_label">Thermometer</string>
-    <string name="too_hot_label">Pixel फ़ोन बहुत गर्म हो गया है</string>
+    <string name="too_hot_label">%1$s फ़ोन बहुत गर्म हो गया है</string>
     <string name="undo_action_sounddose">पहले जैसा करें</string>
     <string name="volume_panel_clear_calling_title">बैकग्राउंड का शोर कम करने वाली सुविधा</string>
     <string name="volume_panel_device_settings_title">डिवाइस की सेटिंग</string>

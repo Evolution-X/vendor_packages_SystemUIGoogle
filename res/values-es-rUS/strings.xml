@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">El teléfono se enfrió y funciona con normalidad nuevamente.\n\nEl teléfono puede calentarse por los siguientes factores:\n\t• Actividades que consumen mucha batería, como ver videos, jugar y navegar.\n\t• Carga o descarga de archivos grandes\n\t• Exposición a la luz solar directa</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Más información</string>
     <string name="post_shutdown_mode_dialog_title">Tu teléfono estaba en modo de bajo consumo debido al calor</string>
-    <string name="pulsar_enabled_notification_text">Pixel ahora ayuda a administrar el rendimiento y el estado de la batería a largo plazo. Puedes desactivar esta opción en la Configuración.</string>
+    <string name="pulsar_enabled_notification_text">%1$s ahora ayuda a administrar el rendimiento y el estado de la batería a largo plazo. Puedes desactivar esta opción en la Configuración.</string>
     <string name="pulsar_enabled_notification_title">La asistencia para el estado de la batería está activada</string>
     <string name="pulsar_reminder_notification_text">Activa la asistencia para el estado de la batería para administrar su estado y rendimiento a largo plazo.</string>
     <string name="pulsar_reminder_notification_title">La asistencia para el estado de la batería está desactivada</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">La batería estuvo caliente durante un período prolongado. La carga normal se reanudará cuando la batería se enfríe más</string>
     <string name="temp_defender_notify_title">Se limitó la carga para proteger la batería</string>
     <string name="thermometer_label">Termómetro</string>
-    <string name="too_hot_label">El teléfono Pixel está demasiado caliente</string>
+    <string name="too_hot_label">El teléfono %1$s está demasiado caliente</string>
     <string name="undo_action_sounddose">Deshacer</string>
     <string name="volume_panel_clear_calling_title">Llamadas nítidas</string>
     <string name="volume_panel_device_settings_title">Configuración del dispositivo</string>

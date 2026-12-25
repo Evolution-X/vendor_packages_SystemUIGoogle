@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Телефон охладился и работает нормально.\n\nВозможные причины перегрева:\n\t• Интенсивное использование батареи, например во время игр, навигации или просмотра видео.\n\t• Скачивание или загрузка больших файлов.\n\t• Нахождение устройства на солнце.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Подробнее</string>
     <string name="post_shutdown_mode_dialog_title">Устройство находилось в режиме энергосбережения из-за перегрева</string>
-    <string name="pulsar_enabled_notification_text">Теперь Pixel помогает поддерживать батарею устройства в рабочем состоянии. Эту функцию можно отключить в настройках.</string>
+    <string name="pulsar_enabled_notification_text">Теперь %1$s помогает поддерживать батарею устройства в рабочем состоянии. Эту функцию можно отключить в настройках.</string>
     <string name="pulsar_enabled_notification_title">Контроль состояния батареи включен</string>
     <string name="pulsar_reminder_notification_text">Включите эту функцию, чтобы дольше поддерживать батарею устройства в рабочем состоянии.</string>
     <string name="pulsar_reminder_notification_title">Контроль состояния батареи отключен</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Батарея долгое время была теплой. Зарядка в обычном режиме возобновится, когда батарея остынет.</string>
     <string name="temp_defender_notify_title">Зарядка ограничена для защиты батареи</string>
     <string name="thermometer_label">Термометр</string>
-    <string name="too_hot_label">Перегрев Pixel</string>
+    <string name="too_hot_label">Перегрев %1$s</string>
     <string name="undo_action_sounddose">Отменить</string>
     <string name="volume_panel_clear_calling_title">Чистый звук</string>
     <string name="volume_panel_device_settings_title">Настройки устройства</string>

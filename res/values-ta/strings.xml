@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">மொபைலின் சூடு குறைந்து வழக்கம் போல் இயங்குகிறது.\n\nபின்வரும் சூழ்நிலைகளில் உங்கள் மொபைல் மிகவும் சூடாகலாம்:\n\t• வீடியோ, கேமிங், வழிசெலுத்தல் போன்ற பேட்டரியை அதிகமாக உபயோகிக்கும் செயல்களைச் செய்தல்\n\t• பெரிய ஃபைல்களைப் பதிவிறக்குதல் அல்லது பதிவேற்றுதல்\n\t• நேரடியாகச் சூரிய ஒளி படுதல்</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">மேலும் அறிக</string>
     <string name="post_shutdown_mode_dialog_title">மொபைல் சூடானதால் அது குறைவான பவர் பயன்முறையில் இருந்தது</string>
-    <string name="pulsar_enabled_notification_text">Pixel இப்போது உங்கள் பேட்டரியின் நீண்டகாலப் பயன்பாட்டையும் செயல்திறனையும் நிர்வகிக்க உதவுகிறது. இதை நீங்கள் அமைப்புகளில் ஆஃப் செய்யலாம்.</string>
+    <string name="pulsar_enabled_notification_text">%1$s இப்போது உங்கள் பேட்டரியின் நீண்டகாலப் பயன்பாட்டையும் செயல்திறனையும் நிர்வகிக்க உதவுகிறது. இதை நீங்கள் அமைப்புகளில் ஆஃப் செய்யலாம்.</string>
     <string name="pulsar_enabled_notification_title">பேட்டரி நிலை தொடர்பான உதவி ஆன் செய்யப்பட்டுள்ளது</string>
     <string name="pulsar_reminder_notification_text">உங்கள் பேட்டரியின் நீண்டகாலப் பயன்பாட்டையும் செயல்திறனையும் நிர்வகிக்க உதவுவதற்கு பேட்டரி நிலை உதவியை ஆன் செய்யவும்</string>
     <string name="pulsar_reminder_notification_title">பேட்டரி நிலை உதவி ஆஃப் செய்யப்பட்டுள்ளது</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">உங்கள் பேட்டரி அதிக நேரம் சூடாக இருந்தது. உங்கள் பேட்டரியின் சூடு சற்று குறைந்ததும் இயல்பான சார்ஜிங் தொடங்கும்</string>
     <string name="temp_defender_notify_title">பேட்டரியைப் பாதுகாக்க சார்ஜிங் கட்டுப்படுத்தப்பட்டுள்ளது</string>
     <string name="thermometer_label">தெர்மாமீட்டர்</string>
-    <string name="too_hot_label">Pixel அதிகச் சூடாக உள்ளது</string>
+    <string name="too_hot_label">%1$s அதிகச் சூடாக உள்ளது</string>
     <string name="undo_action_sounddose">செயல்தவிர்</string>
     <string name="volume_panel_clear_calling_title">தெளிவான அழைப்பு</string>
     <string name="volume_panel_device_settings_title">சாதன அமைப்புகள்</string>

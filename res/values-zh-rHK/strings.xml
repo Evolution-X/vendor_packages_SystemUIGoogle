@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">手機已降溫，並回復正常運作。\n\n以下情況可導致手機過熱：\n\t• 使用需要大量耗電的功能，例如觀看影片、玩遊戲和導航\n\t• 下載或上載大型檔案\n\t• 受陽光直射</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">瞭解詳情</string>
     <string name="post_shutdown_mode_dialog_title">手機因過熱而進入了低耗電模式</string>
-    <string name="pulsar_enabled_notification_text">Pixel 現可助你管理電池的長遠效能和表現。你可以前往「設定」關閉此設定。</string>
+    <string name="pulsar_enabled_notification_text">%1$s 現可助你管理電池的長遠效能和表現。你可以前往「設定」關閉此設定。</string>
     <string name="pulsar_enabled_notification_title">電池效能輔助功能已開啟</string>
     <string name="pulsar_reminder_notification_text">開啟電池效能輔助功能可助你管理電池的長遠效能和表現</string>
     <string name="pulsar_reminder_notification_title">電池效能輔助功能已關閉</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">電池已長時間過熱。待電池進一步降溫後，充電便會回復正常</string>
     <string name="temp_defender_notify_title">為保護電池，系統會限制充電</string>
     <string name="thermometer_label">溫度計</string>
-    <string name="too_hot_label">Pixel 過熱</string>
+    <string name="too_hot_label">%1$s 過熱</string>
     <string name="undo_action_sounddose">復原</string>
     <string name="volume_panel_clear_calling_title">清晰通話</string>
     <string name="volume_panel_device_settings_title">裝置設定</string>

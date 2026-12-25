@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Votre téléphone s\'est refroidi et fonctionne à nouveau normalement.\n\nVotre téléphone peut surchauffer si :\n\t• vos activités consomment beaucoup de batterie (vidéos, jeux, navigation, etc.) ;\n\t• vous téléchargez ou importez de gros fichiers ;\n\t• il est directement exposé au soleil.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">En savoir plus</string>
     <string name="post_shutdown_mode_dialog_title">Votre téléphone était en mode économie d\'énergie en raison de la chaleur</string>
-    <string name="pulsar_enabled_notification_text">Pixel vous aide désormais à gérer l\'état et les performances de votre batterie à long terme. Vous pouvez désactiver cette option dans les Paramètres.</string>
+    <string name="pulsar_enabled_notification_text">%1$s vous aide désormais à gérer l\'état et les performances de votre batterie à long terme. Vous pouvez désactiver cette option dans les Paramètres.</string>
     <string name="pulsar_enabled_notification_title">L\'assistant d\'état de la batterie est activé</string>
     <string name="pulsar_reminder_notification_text">Activez l\'assistant d\'état de la batterie afin de gérer l\'état et les performances de la batterie sur le long terme</string>
     <string name="pulsar_reminder_notification_title">L\'assistant d\'état de la batterie est désactivé</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Votre batterie est restée chaude pendant une période prolongée. La recharge normale reprendra une fois que votre batterie aura refroidi davantage</string>
     <string name="temp_defender_notify_title">La recharge est limitée pour protéger la batterie</string>
     <string name="thermometer_label">Thermomètre</string>
-    <string name="too_hot_label">Pixel trop chaud</string>
+    <string name="too_hot_label">%1$s trop chaud</string>
     <string name="undo_action_sounddose">Annuler</string>
     <string name="volume_panel_clear_calling_title">Clarté du son de l\'interlocuteur</string>
     <string name="volume_panel_device_settings_title">Paramètres de l\'appareil</string>

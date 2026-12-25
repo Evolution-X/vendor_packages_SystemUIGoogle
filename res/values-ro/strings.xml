@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefonul s-a răcit și funcționează din nou normal.\n\nTelefonul se poate încălzi prea mult atunci când:\n\t• realizezi activități care consumă multă baterie, cum ar fi rularea videoclipurilor, a jocurilor și a navigării;\n\t• descarci sau încarci fișiere mari;\n\t• este expus la lumina solară directă.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Află mai multe</string>
     <string name="post_shutdown_mode_dialog_title">Telefonul a fost în modul Consum scăzut din cauza căldurii</string>
-    <string name="pulsar_enabled_notification_text">Pixel te ajută acum să gestionezi starea și performanța pe termen lung ale bateriei. Poți dezactiva această opțiune din Setări.</string>
+    <string name="pulsar_enabled_notification_text">%1$s te ajută acum să gestionezi starea și performanța pe termen lung ale bateriei. Poți dezactiva această opțiune din Setări.</string>
     <string name="pulsar_enabled_notification_title">Asistența pentru starea bateriei este activată</string>
     <string name="pulsar_reminder_notification_text">Activează asistența pentru starea bateriei pentru a gestiona starea și performanța pe termen lung ale bateriei.</string>
     <string name="pulsar_reminder_notification_title">Asistența pentru starea bateriei este dezactivată</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Bateria a fost caldă mult timp. Încărcarea normală va fi reluată după ce bateria se mai răcește.</string>
     <string name="temp_defender_notify_title">Încărcarea este limitată pentru a proteja bateria</string>
     <string name="thermometer_label">Termometru</string>
-    <string name="too_hot_label">Pixel este prea fierbinte</string>
+    <string name="too_hot_label">%1$s este prea fierbinte</string>
     <string name="undo_action_sounddose">Anulează</string>
     <string name="volume_panel_clear_calling_title">Apelare cu sunet clar</string>
     <string name="volume_panel_device_settings_title">Setările dispozitivului</string>

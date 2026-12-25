@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefonunuz soyuyub və yenidən normal qaydada işləyir.\n\nTelefonunuz aşağıdakı hallarda çox isinə bilər:\n\t• Video, oyun və naviqasiya kimi batareyanı çox tükədən fəaliyyətlərdən istifadə edildikdə\n\t• Böyük fayllar endirildikdə və ya yükləndikdə\n\t• Birbaşa gün işığı altında</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Ətraflı məlumat</string>
     <string name="post_shutdown_mode_dialog_title">Telefon istilik ilə əlaqədar aşağı enerji rejimində olub</string>
-    <string name="pulsar_enabled_notification_text">Pixel artıq batareyanın uzunmüddətli tutum və performansını idarə etməyə kömək edir. Ayarlarda söndürə bilərsiniz.</string>
+    <string name="pulsar_enabled_notification_text">%1$s artıq batareyanın uzunmüddətli tutum və performansını idarə etməyə kömək edir. Ayarlarda söndürə bilərsiniz.</string>
     <string name="pulsar_enabled_notification_title">Batareya tutumu yardımçısı aktivdir</string>
     <string name="pulsar_reminder_notification_text">Batareyanın uzunmüddətli tutum və performansını idarə etmək üçün batareya tutumu yardımını yandırın</string>
     <string name="pulsar_reminder_notification_title">Batareya tutumu yardımı sönülüdür</string>

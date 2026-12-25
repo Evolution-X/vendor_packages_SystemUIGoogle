@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">スマートフォンの温度が下がり、通常どおりに動作しています。\n\n次のような操作を行うと、スマートフォンが熱くなることがあります。\n\t• バッテリーを大量に消費する操作（動画、ゲーム、ナビなど）を行う\n\t• サイズの大きいファイルをダウンロードまたはアップロードする\n\t• 直射日光の当たる場所で使用する</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">詳細</string>
     <string name="post_shutdown_mode_dialog_title">温度上昇により一時的に低電力モードになりました</string>
-    <string name="pulsar_enabled_notification_text">Google Pixel ではバッテリー ヘルスやパフォーマンスを長期的に管理できます。この動作は設定で OFF にできます。</string>
+    <string name="pulsar_enabled_notification_text">%1$s ではバッテリー ヘルスやパフォーマンスを長期的に管理できます。この動作は設定で OFF にできます。</string>
     <string name="pulsar_enabled_notification_title">バッテリー ヘルス アシスタントが ON になっています</string>
     <string name="pulsar_reminder_notification_text">バッテリー ヘルス アシスタントを ON にすると、バッテリー ヘルスやパフォーマンスの長期的な維持に役立ちます</string>
     <string name="pulsar_reminder_notification_title">バッテリー ヘルス アシスタントは OFF です</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">バッテリーが長時間熱くなっていました。バッテリーの温度がさらに下がると、通常の充電が再開されます</string>
     <string name="temp_defender_notify_title">バッテリーを保護するため、充電は制限されています</string>
     <string name="thermometer_label">温度計</string>
-    <string name="too_hot_label">Pixel が過熱しています</string>
+    <string name="too_hot_label">%1$s が過熱しています</string>
     <string name="undo_action_sounddose">元に戻す</string>
     <string name="volume_panel_clear_calling_title">クリア音声通話</string>
     <string name="volume_panel_device_settings_title">デバイスの設定</string>

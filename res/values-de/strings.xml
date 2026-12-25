@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Dein Smartphone ist abgekühlt und funktioniert wieder normal.\n\nDein Smartphone kann zu heiß werden, wenn du:\n\t• Aktivitäten mit hohem Stromverbrauch wie Videos, Spiele und Navigation ausführst\n\t• große Dateien herunterlädst oder hochlädst\n\t• es direkter Sonneneinstrahlung aussetzt</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Weitere Informationen</string>
     <string name="post_shutdown_mode_dialog_title">Dein Smartphone war aufgrund von Überhitzung im Energiesparmodus</string>
-    <string name="pulsar_enabled_notification_text">Dein Pixel hilft dir jetzt dabei, Zustand und Leistung des Akkus auf lange Sicht zu optimieren. Dies lässt sich in den Einstellungen deaktivieren.</string>
+    <string name="pulsar_enabled_notification_text">Dein %1$s hilft dir jetzt dabei, Zustand und Leistung des Akkus auf lange Sicht zu optimieren. Dies lässt sich in den Einstellungen deaktivieren.</string>
     <string name="pulsar_enabled_notification_title">Optimierung des Akkuzustands ist aktiviert</string>
     <string name="pulsar_reminder_notification_text">Wenn du die Optimierung des Akkuzustands aktivierst, trägt das dazu bei, Zustand und Leistung des Akkus auf lange Sicht zu optimieren.</string>
     <string name="pulsar_reminder_notification_title">Optimierung des Akkuzustands deaktiviert</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Dein Akku war über einen längeren Zeitraum warm. Der normale Ladevorgang wird fortgesetzt, sobald sich der Akku weiter abgekühlt hat.</string>
     <string name="temp_defender_notify_title">Der Ladevorgang ist eingeschränkt, um den Akku zu schonen</string>
     <string name="thermometer_label">Thermometer</string>
-    <string name="too_hot_label">Pixel zu heiß</string>
+    <string name="too_hot_label">%1$s zu heiß</string>
     <string name="undo_action_sounddose">Rückgängig machen</string>
     <string name="volume_panel_clear_calling_title">Glasklare Anrufe</string>
     <string name="volume_panel_device_settings_title">Geräteeinstellungen</string>

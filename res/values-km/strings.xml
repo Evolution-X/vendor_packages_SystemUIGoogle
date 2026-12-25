@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">ទូរសព្ទរបស់អ្នកចុះត្រជាក់ហើយ និងកំពុងដំណើរការធម្មតាឡើងវិញ។\n\nទូរសព្ទរបស់អ្នកអាចឡើងកម្ដៅខ្លាំងពេកនៅពេល៖\n • ប្រើប្រាស់សកម្មភាពដែលប្រើថ្មខ្លាំងដូចជាមើលវីដេអូ លេងហ្គេម និងការរុករកផ្លូវ\n • ទាញយក ឬបង្ហោះឯកសារធំៗ\n • នៅក្រោមពន្លឺថ្ងៃដោយផ្ទាល់</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">ស្វែងយល់បន្ថែម</string>
     <string name="post_shutdown_mode_dialog_title">ទូរសព្ទរបស់អ្នកស្ថិតក្នុងមុខងារថាមពលទាប ដោយសារកម្ដៅ</string>
-    <string name="pulsar_enabled_notification_text">ឥឡូវនេះ Pixel កំពុងជួយគ្រប់គ្រងប្រតិបត្តិការ និងគុណភាព​ថ្មរយៈពេលវែងរបស់អ្នក។ អ្នកអាចបិទវា​បាននៅក្នុងការកំណត់។</string>
+    <string name="pulsar_enabled_notification_text">ឥឡូវនេះ %1$s កំពុងជួយគ្រប់គ្រងប្រតិបត្តិការ និងគុណភាព​ថ្មរយៈពេលវែងរបស់អ្នក។ អ្នកអាចបិទវា​បាននៅក្នុងការកំណត់។</string>
     <string name="pulsar_enabled_notification_title">ជំនួយ​ការគុណភាព​ថ្មត្រូវបានបើក</string>
     <string name="pulsar_reminder_notification_text">បើកជំនួយ​ការគុណភាព​ថ្ម ដើម្បីជួយគ្រប់គ្រងប្រតិបត្តិការ និងគុណភាព​ថ្មរយៈពេលវែងរបស់អ្នក</string>
     <string name="pulsar_reminder_notification_title">ជំនួយ​ការគុណភាព​ថ្មត្រូវបានបិទ</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">ថ្មរបស់អ្នកឡើងក្ដៅរយៈពេលយូរ។ ការសាកថ្មធម្មតានឹងបន្តឡើងវិញ ពេលថ្មរបស់អ្នកចុះត្រជាក់ថែមទៀត</string>
     <string name="temp_defender_notify_title">ការសាកត្រូវបានដាក់កំហិត ដើម្បីការពារថ្ម</string>
     <string name="thermometer_label">ទែម៉ូម៉ែត្រ</string>
-    <string name="too_hot_label">Pixel ក្ដៅពេក</string>
+    <string name="too_hot_label">%1$s ក្ដៅពេក</string>
     <string name="undo_action_sounddose">ត្រឡប់វិញ</string>
     <string name="volume_panel_clear_calling_title">សំឡេងឮច្បាស់</string>
     <string name="volume_panel_device_settings_title">ការកំណត់​ឧបករណ៍</string>

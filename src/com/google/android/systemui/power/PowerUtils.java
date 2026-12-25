@@ -32,6 +32,11 @@ import java.util.Locale;
 import java.util.Optional;
 
 public final class PowerUtils {
+    /** The name the device is sold under, or its model. */
+    public static String getDeviceName() {
+        return android.os.SystemProperties.get("ro.product.marketname", android.os.Build.MODEL);
+    }
+
 
     private static final String TAG = "PowerUtils";
 

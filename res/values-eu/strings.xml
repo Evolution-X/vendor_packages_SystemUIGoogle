@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefonoa hoztu da eta modu normalean dabil orain.\n\nBaliteke telefonoa gehiegi berotzea kasu hauetan:\n\t• Bateria asko erabiltzen duten jarduerak egitean (adibidez, bideoak ikustean, jokoetan aritzean eta nabigazioa erabiltzean).\n\t• Fitxategi handiak deskargatzean edo kargatzean.\n\t• Eguzkitan zuzenean egotean.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Informazio gehiago</string>
     <string name="post_shutdown_mode_dialog_title">Telefonoa kontsumo txikiko moduan zegoen beroegi zegoelako</string>
-    <string name="pulsar_enabled_notification_text">Orain, Pixel-ek bateriaren epe luzeko egoera eta errendimendua kudeatzen laguntzen du. Aukera hori desaktibatzeko, joan Ezarpenak atalera.</string>
+    <string name="pulsar_enabled_notification_text">Orain, %1$s-ek bateriaren epe luzeko egoera eta errendimendua kudeatzen laguntzen du. Aukera hori desaktibatzeko, joan Ezarpenak atalera.</string>
     <string name="pulsar_enabled_notification_title">Bateriaren egoerari buruzko laguntza aktibatuta dago</string>
     <string name="pulsar_reminder_notification_text">Aktibatu bateriaren egoerari buruzko laguntza epe luzeko egoera eta errendimendua kudeatzeko</string>
     <string name="pulsar_reminder_notification_title">Bateriaren egoerari buruzko laguntza desaktibatuta dago</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Bateria bero egon da denbora luzez. Bateria hotzago dagoenean berrekingo zaio kargari.</string>
     <string name="temp_defender_notify_title">Kargatzea mugatuta dago bateria babesteko</string>
     <string name="thermometer_label">Termometroa</string>
-    <string name="too_hot_label">Pixel beroegi dago</string>
+    <string name="too_hot_label">%1$s beroegi dago</string>
     <string name="undo_action_sounddose">Desegin</string>
     <string name="volume_panel_clear_calling_title">Dei garbiak</string>
     <string name="volume_panel_device_settings_title">Gailuaren ezarpenak</string>

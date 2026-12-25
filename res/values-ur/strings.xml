@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">آپ کا فون ٹھنڈا ہو گیا ہے اور دوبارہ حسب معمول چل رہا ہے۔\n\nآپ کا فون مندرجہ ذیل وجوہات کی بناء پر بہت زیادہ گرم ہو سکتا ہے:\n\t• ویڈیو، گیمنگ اور نیویگیشن جیسی زیادہ بیٹری استعمال کرنے والی سرگرمیوں کا استعمال کرنا\n\t• بڑی فائلز کو ڈاؤن لوڈ یا اپ لوڈ کرنا\n\t• فون کو براہ راست سورج کی روشنی میں رکھنا</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">مزید جانیں</string>
     <string name="post_shutdown_mode_dialog_title">گرم ہونے کی وجہ سے آپ کا فون کم پاور موڈ میں تھا</string>
-    <string name="pulsar_enabled_notification_text">‏اب Pixel آپ کی بیٹری کی طویل مدتی صحت اور کارکردگی کا نظم کرنے میں مدد کر رہا ہے۔ آپ اسے ترتیبات میں آف کر سکتے ہیں۔</string>
+    <string name="pulsar_enabled_notification_text">‏اب %1$s آپ کی بیٹری کی طویل مدتی صحت اور کارکردگی کا نظم کرنے میں مدد کر رہا ہے۔ آپ اسے ترتیبات میں آف کر سکتے ہیں۔</string>
     <string name="pulsar_enabled_notification_title">بیٹری کی صحت اسسٹنٹ آن ہے</string>
     <string name="pulsar_reminder_notification_text">اپنی بیٹری کی طویل مدتی صحت اور کارکردگی کا نظم کرنے میں مدد کیلئے، بیٹری کی صحت کی معاونت کو آن کریں</string>
     <string name="pulsar_reminder_notification_title">بیٹری کی صحت کی معاونت آف ہے</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">آپ کی بیٹری توسیعی مدت تک گرم رہی۔ آپ کی بیٹری کے مزید ٹھنڈے ہونے کے بعد نارمل چارجنگ دوبارہ شروع ہو جائے گی</string>
     <string name="temp_defender_notify_title">بیٹری کی حفاظت کرنے کیلئے چارجنگ محدود ہے</string>
     <string name="thermometer_label">تھرما میٹر</string>
-    <string name="too_hot_label">‏Pixel بہت گرم ہے</string>
+    <string name="too_hot_label">‏%1$s بہت گرم ہے</string>
     <string name="undo_action_sounddose">کالعدم کریں</string>
     <string name="volume_panel_clear_calling_title">کلیئر کالنگ</string>
     <string name="volume_panel_device_settings_title">آلہ کی ترتیبات</string>

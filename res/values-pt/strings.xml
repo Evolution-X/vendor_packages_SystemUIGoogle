@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Seu dispositivo esfriou e está funcionando normalmente de novo.\n\nVeja algumas possíveis razões para superaquecimento:\n\t• Realizar atividades que consomem muita bateria, como assistir vídeos, jogar e navegar na Internet\n\t• Baixar ou enviar arquivos grandes\n\t• Expor o aparelho à luz solar direta</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Saiba mais</string>
     <string name="post_shutdown_mode_dialog_title">O smartphone estava no modo de economia de bateria devido ao calor</string>
-    <string name="pulsar_enabled_notification_text">Agora o Pixel ajuda a gerenciar o desempenho e a integridade de longo prazo da bateria. É possível desativar essa opção nas configurações.</string>
+    <string name="pulsar_enabled_notification_text">Agora o %1$s ajuda a gerenciar o desempenho e a integridade de longo prazo da bateria. É possível desativar essa opção nas configurações.</string>
     <string name="pulsar_enabled_notification_title">A assistência de integridade da bateria está ativada</string>
     <string name="pulsar_reminder_notification_text">Ative a assistência de integridade da bateria para gerenciar o desempenho e a integridade de longo prazo da bateria</string>
     <string name="pulsar_reminder_notification_title">A assistência de integridade da bateria está desativada</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Sua bateria ficou quente por muito tempo. O carregamento normal será retomado quando a bateria esfriar mais.</string>
     <string name="temp_defender_notify_title">O carregamento está limitado para proteger a bateria</string>
     <string name="thermometer_label">Termômetro</string>
-    <string name="too_hot_label">O Pixel está muito quente</string>
+    <string name="too_hot_label">O %1$s está muito quente</string>
     <string name="undo_action_sounddose">Desfazer</string>
     <string name="volume_panel_clear_calling_title">Chamadas Nítidas</string>
     <string name="volume_panel_device_settings_title">Configurações do dispositivo</string>

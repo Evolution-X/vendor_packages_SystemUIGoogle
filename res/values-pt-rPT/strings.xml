@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">O telemóvel arrefeceu e está a funcionar normalmente outra vez.\n\nO telemóvel pode aquecer demasiado quando:\n\t• Usa atividades que consomem muita bateria, como vídeo, jogos e navegação\n\t• Transfere ou carrega ficheiros grandes\n\t• Está sob luz solar direta</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Saber mais</string>
     <string name="post_shutdown_mode_dialog_title">O telemóvel estava no modo de baixo consumo devido ao calor</string>
-    <string name="pulsar_enabled_notification_text">O Pixel está agora a ajudar a gerir o estado e o desempenho da bateria a longo prazo. Pode desativar esta opção nas Definições.</string>
+    <string name="pulsar_enabled_notification_text">O %1$s está agora a ajudar a gerir o estado e o desempenho da bateria a longo prazo. Pode desativar esta opção nas Definições.</string>
     <string name="pulsar_enabled_notification_title">A assistência do estado da bateria está ativada</string>
     <string name="pulsar_reminder_notification_text">Ative a assistência do estado da bateria para ajudar a gerir o estado e o desempenho da bateria a longo prazo</string>
     <string name="pulsar_reminder_notification_title">A assistência do estado da bateria está desativada</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">A bateria esteve quente durante um período prolongado. O carregamento normal vai ser retomado quando a bateria arrefecer mais</string>
     <string name="temp_defender_notify_title">O carregamento está limitado para proteger a bateria</string>
     <string name="thermometer_label">Termómetro</string>
-    <string name="too_hot_label">Pixel demasiado quente</string>
+    <string name="too_hot_label">%1$s demasiado quente</string>
     <string name="undo_action_sounddose">Anular</string>
     <string name="volume_panel_clear_calling_title">Chamadas nítidas</string>
     <string name="volume_panel_device_settings_title">Definições do dispositivo</string>

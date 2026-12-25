@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">თქვენი ტელეფონი გაგრილდა და ისევ ნორმალურად მუშაობს.\n\nტელეფონი შეიძლება გაცხელდეს:\n\t• აქტივობებისას, რომლებიც აქტიურად მოიხმარს ბატარეას (მაგ. ვიდეო, თამაში და ნავიგაცია)\n\t• დიდი ფაილების ჩამოტვირთვისას და ატვირთვისას\n\t• მზის პირდაპირი სხივების ქვეშ ყოფნისას</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">შეიტყვეთ მეტი</string>
     <string name="post_shutdown_mode_dialog_title">გაცხელების გამო თქვენი ტელეფონი დაბალი ენერგიის რეჟიმში იყო</string>
-    <string name="pulsar_enabled_notification_text">Pixel ახლა უკვე თქვენი ბატარეის მდგომარეობისა და ეფექტურობის გრძელვადიან პერსპექტივაში მართვაში გეხმარებათ. ამის გამორთვა პარამეტრებიდან შეგიძლიათ.</string>
+    <string name="pulsar_enabled_notification_text">%1$s ახლა უკვე თქვენი ბატარეის მდგომარეობისა და ეფექტურობის გრძელვადიან პერსპექტივაში მართვაში გეხმარებათ. ამის გამორთვა პარამეტრებიდან შეგიძლიათ.</string>
     <string name="pulsar_enabled_notification_title">ბატარეის მდგომარეობის ასისტენტი ჩართულია</string>
     <string name="pulsar_reminder_notification_text">ჩართეთ ბატარეის მდგომარეობის შენარჩუნებაში დამხმარე, რათა თქვენი ბატარეის მდგომარეობა და ეფექტურობა გრძელვადიანად მართოთ</string>
     <string name="pulsar_reminder_notification_title">ბატარეის მდგომარეობის შენარჩუნებაში დამხმარე გამორთულია</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">თქვენი ბატარეა თბილი იყო დიდი ხნის განმავლობაში. ნორმალური დატენა განახლდება მას შემდეგ, რაც თქვენი ბატარეა კიდევ უფრო გაგრილდება</string>
     <string name="temp_defender_notify_title">დატენა შეზღუდულია ბატარეის დასაცავად</string>
     <string name="thermometer_label">თერმომეტრი</string>
-    <string name="too_hot_label">Pixel ზედმეტად ცხელია</string>
+    <string name="too_hot_label">%1$s ზედმეტად ცხელია</string>
     <string name="undo_action_sounddose">მოქმედების გაუქმება</string>
     <string name="volume_panel_clear_calling_title">სუფთა აუდიო</string>
     <string name="volume_panel_device_settings_title">მოწყობილობის პარამეტრები</string>

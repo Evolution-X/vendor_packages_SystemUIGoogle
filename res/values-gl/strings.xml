@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">O teu teléfono arrefriou, polo que xa funciona con normalidade.\n\nO teléfono pode quentarse en exceso nas seguintes situacións:\n\t• Se levas a cabo actividades que consuman moita batería (ver vídeos, xogar, navegar…)\n\t• Se descargas ou cargas ficheiros grandes\n\t• Se lle dá o sol directamente</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Máis información</string>
     <string name="post_shutdown_mode_dialog_title">O teu teléfono estaba en modo de baixo consumo debido á calor</string>
-    <string name="pulsar_enabled_notification_text">Agora Pixel axuda a xestionar o estado e o rendemento da batería a longo prazo. Podes desactivar esta función en Configuración.</string>
+    <string name="pulsar_enabled_notification_text">Agora %1$s axuda a xestionar o estado e o rendemento da batería a longo prazo. Podes desactivar esta función en Configuración.</string>
     <string name="pulsar_enabled_notification_title">Está activada a asistencia respecto do estado da batería</string>
     <string name="pulsar_reminder_notification_text">Activa a asistencia respecto do estado da batería para que che axude a xestionar o estado e rendemento da batería a longo prazo.</string>
     <string name="pulsar_reminder_notification_title">Está desactivada a asistencia respecto do estado da batería</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">A batería estivo quente durante bastante tempo. En canto arrefríe un pouco, retomarase a carga normal.</string>
     <string name="temp_defender_notify_title">Limitouse a carga para protexer a batería</string>
     <string name="thermometer_label">Termómetro</string>
-    <string name="too_hot_label">O Pixel queceu demasiado</string>
+    <string name="too_hot_label">O %1$s queceu demasiado</string>
     <string name="undo_action_sounddose">Desfacer</string>
     <string name="volume_panel_clear_calling_title">Chamadas nítidas</string>
     <string name="volume_panel_device_settings_title">Configuración do dispositivo</string>

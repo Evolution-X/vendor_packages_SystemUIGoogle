@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">تلفنتان خنک شده است و دوباره به‌طور عادی کار می‌کند.\n\nتلفنتان در شرایط زیر می‌تواند بیش‌از حد گرم شود:\n\t• هنگام فعالیت‌هایی که زیاد از باتری استفاده می‌کنند، مانند تماشای ویدیو، بازی کردن، و ناوبری\n\t• هنگام بارگیری یا بارگذاری فایل‌های بزرگ\n\t• درمعرض نور مستقیم خورشید</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">بیشتر بدانید</string>
     <string name="post_shutdown_mode_dialog_title">تلفنتان به‌دلیل داغ شدن، در حالت کم‌مصرف بود</string>
-    <string name="pulsar_enabled_notification_text">‏‫Pixel اکنون در مدیریت عملکرد و سلامت بلندمدت باتری به شما کمک می‌کند. می‌توانید این ویژگی را در «تنظیمات» خاموش کنید.</string>
+    <string name="pulsar_enabled_notification_text">‏‫%1$s اکنون در مدیریت عملکرد و سلامت بلندمدت باتری به شما کمک می‌کند. می‌توانید این ویژگی را در «تنظیمات» خاموش کنید.</string>
     <string name="pulsar_enabled_notification_title">دستیار سلامت باتری روشن است</string>
     <string name="pulsar_reminder_notification_text">«دستیار سلامت باتری» را روشن کنید تا در مدیریت عملکرد و سلامت بلندمدت باتری به شما کمک کند</string>
     <string name="pulsar_reminder_notification_title">«دستیار سلامت باتری» خاموش است</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">باتری برای مدت زیادی گرم بود. شارژ عادی پس‌از خنک شدن بیشتر باتری ازسر گرفته خواهد شد</string>
     <string name="temp_defender_notify_title">برای محافظت از باتری، شارژ محدود شده است</string>
     <string name="thermometer_label">دماسنج</string>
-    <string name="too_hot_label">‏Pixel بیش‌ازحد داغ شده است</string>
+    <string name="too_hot_label">‏%1$s بیش‌ازحد داغ شده است</string>
     <string name="undo_action_sounddose">واگرداندن</string>
     <string name="volume_panel_clear_calling_title">تصفیه صدا</string>
     <string name="volume_panel_device_settings_title">تنظیمات دستگاه</string>

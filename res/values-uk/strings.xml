@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Телефон охолов і знову працює як зазвичай.\n\nВін може перегріватися, якщо ви:\n\t• використовуєте функції, які споживають багато заряду, наприклад дивитесь відео, граєте в ігри чи користуєтесь навігацією;\n\t• завантажуєте великі файли;\n\t• тримаєте телефон під прямим сонячним промінням.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Докладніше</string>
     <string name="post_shutdown_mode_dialog_title">Телефон перегрівся й працював у режимі зниженого енергоспоживання</string>
-    <string name="pulsar_enabled_notification_text">Тепер Pixel допомагає керувати продуктивністю й довговічністю акумулятора. Цю функцію можна вимкнути в налаштуваннях.</string>
+    <string name="pulsar_enabled_notification_text">Тепер %1$s допомагає керувати продуктивністю й довговічністю акумулятора. Цю функцію можна вимкнути в налаштуваннях.</string>
     <string name="pulsar_enabled_notification_title">Керування станом акумулятора ввімкнено</string>
     <string name="pulsar_reminder_notification_text">Увімкніть керування станом акумулятора, щоб підтримувати його продуктивність й довговічність</string>
     <string name="pulsar_reminder_notification_title">Керування станом акумулятора вимкнено</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Акумулятор був теплий протягом тривалого часу. Звичайне заряджання відновиться, коли він охолоне.</string>
     <string name="temp_defender_notify_title">Щоб захистити акумулятор, заряджання обмежено</string>
     <string name="thermometer_label">Термометр</string>
-    <string name="too_hot_label">Телефон Pixel загарячий</string>
+    <string name="too_hot_label">Телефон %1$s загарячий</string>
     <string name="undo_action_sounddose">Відмінити</string>
     <string name="volume_panel_clear_calling_title">Чистий звук</string>
     <string name="volume_panel_device_settings_title">Налаштування пристрою</string>

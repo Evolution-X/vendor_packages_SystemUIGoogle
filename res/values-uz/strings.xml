@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefoningiz sovidi va normal ishlamoqda.\n\nTelefoningiz quyidagi hollarda qizib ketishi mumkin:\n\t• Video, oʻyin va navigatsiya kabi batareya sarfi yuqori faoliyat turlaridan foydalanish\n\t• Katta hajmdagi fayllarni yuklab olish yoki yuklash\n\t• Tik quyosh ostida</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Batafsil</string>
     <string name="post_shutdown_mode_dialog_title">Telefoningiz isib ketishi tufayli past quvvat rejimida edi</string>
-    <string name="pulsar_enabled_notification_text">Pixel endi batareyaning uzoq muddatli salomatligi va unumdorligini boshqarishga yordam bermoqda. Buni Sozlamalarda faolsizlantirishingiz mumkin.</string>
+    <string name="pulsar_enabled_notification_text">%1$s endi batareyaning uzoq muddatli salomatligi va unumdorligini boshqarishga yordam bermoqda. Buni Sozlamalarda faolsizlantirishingiz mumkin.</string>
     <string name="pulsar_enabled_notification_title">Batareya salomatligiga yordam yoniq</string>
     <string name="pulsar_reminder_notification_text">Batareyaning uzoq muddatli salomatligi va unumdorligini boshqarishga yordam berish uchun batareya salomatligiga yordam funksiyasini yoqing</string>
     <string name="pulsar_reminder_notification_title">Batareya salomatligiga yordam funksiyasi oʻchiq</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Batareya uzoq muddat qizib ketgan. Batareya soviganidan keyin odatiy tarzda quvvatlanishda davom etadi</string>
     <string name="temp_defender_notify_title">Batareyani himoyalash uchun quvvatlash cheklandi</string>
     <string name="thermometer_label">Termometr</string>
-    <string name="too_hot_label">Pixel juda qizib ketdi</string>
+    <string name="too_hot_label">%1$s juda qizib ketdi</string>
     <string name="undo_action_sounddose">Bekor qilish</string>
     <string name="volume_panel_clear_calling_title">Tiniq ovoz</string>
     <string name="volume_panel_device_settings_title">Qurilma sozlamalari</string>

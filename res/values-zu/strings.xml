@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Ifoni yakho seyipholile futhi isebenza ngokwejwayelekile futhi.\n\nIfoni yakho ingafudumala kakhulu uma:\n\t• Usebenzisa izinto ezidinga ibhethri njengevidiyo, imidlalo, nokufuna\n\t• Ukudawuniloda noma ukulayisha amafayela amakhulu\n\t• Elangeni ngokuqondile</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Funda kabanzi</string>
     <string name="post_shutdown_mode_dialog_title">Ifoni yakho ibikumodi yamandla aphansi ngenxa yokushisa</string>
-    <string name="pulsar_enabled_notification_text">IPixel manje isiza ukulawula impilo yesikhathi eside yebhethri lakho nokusebenza. Ungavala lokhu Kumasethingi.</string>
+    <string name="pulsar_enabled_notification_text">I%1$s manje isiza ukulawula impilo yesikhathi eside yebhethri lakho nokusebenza. Ungavala lokhu Kumasethingi.</string>
     <string name="pulsar_enabled_notification_title">Ukusizwa kwempilo yebhethri kuvuliwe</string>
     <string name="pulsar_reminder_notification_text">Vula usizo lwempilo yebhethri ukuze usize ukuphatha impilo yebhethri yesikhathi eside nokusebenza kwayo.</string>
     <string name="pulsar_reminder_notification_title">Usizo lwempilo yebhethri luvaliwe</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Ibhethri lakho belifudumele isikhathi esithe ukuba side. Ukushaja okujwayelekile kuzoqhubeka ngemva kokuba ibhethri lakho seliye laphola</string>
     <string name="temp_defender_notify_title">Ukushaja kubekelwe inkathi ethile kuphela ukuze kuvikelwe ibhethri</string>
     <string name="thermometer_label">Ithermometer</string>
-    <string name="too_hot_label">I-Pixel ishisa kakhulu</string>
+    <string name="too_hot_label">I-%1$s ishisa kakhulu</string>
     <string name="undo_action_sounddose">Hlehlisa</string>
     <string name="volume_panel_clear_calling_title">I-Clear Calling</string>
     <string name="volume_panel_device_settings_title">Amasethingi Edivayisi</string>

@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefón sa ochladil a znova funguje normálne.\n\nTelefón sa môže prehrievať v týchto prípadoch:\n\t• keď vykonávate aktivity, ktoré príliš spotrebúvajú batériu, ako sú prehrávanie videí, hranie hier a navigácia;\n\t• keď sťahujete alebo nahrávate veľké súbory;\n\t• keď je telefón na priamom slnečnom svetle.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Ďalšie informácie</string>
     <string name="post_shutdown_mode_dialog_title">Váš telefón bol prehriaty, preto bol v režime nízkej spotreby</string>
-    <string name="pulsar_enabled_notification_text">Pixel môže teraz pomáha spravovať stav a výkon batérie z dlhodobého hľadiska. Môžete to vypnúť v Nastaveniach.</string>
+    <string name="pulsar_enabled_notification_text">%1$s môže teraz pomáha spravovať stav a výkon batérie z dlhodobého hľadiska. Môžete to vypnúť v Nastaveniach.</string>
     <string name="pulsar_enabled_notification_title">Pomoc so stavom batérie je zapnutá</string>
     <string name="pulsar_reminder_notification_text">Zapnite pomoc so stavom batérie, ktorá vám pomôže spravovať jej stav a výkon z dlhodobého hľadiska.</string>
     <string name="pulsar_reminder_notification_title">Pomoc so stavom batérie je vypnutá</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Batéria bola dlhší čas teplá. Normálne nabíjanie bude pokračovať, keď batéria ešte viac vychladne.</string>
     <string name="temp_defender_notify_title">Nabíjanie je obmedzené na ochranu batérie</string>
     <string name="thermometer_label">Teplomer</string>
-    <string name="too_hot_label">Pixel je príliš horúci</string>
+    <string name="too_hot_label">%1$s je príliš horúci</string>
     <string name="undo_action_sounddose">Vrátiť späť</string>
     <string name="volume_panel_clear_calling_title">Čistý zvuk volania</string>
     <string name="volume_panel_device_settings_title">Nastavenia zariadenia</string>

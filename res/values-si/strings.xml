@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">ඔබේ දුරකථනය සිසිල් වී ඇති අතර නැවත සාමාන්‍ය පරිදි ක්‍රියාත්මක වේ.\n\nඔබේ දුරකථනය අධික ලෙස රත් විය හැක්කේ:\n\t• වීඩියෝ, ක්‍රීඩා සහ සංචාලනය වැනි බැටරි-අධික ක්‍රියාකාරකම් භාවිත කිරීමේදී\n\t• විශාල ගොනු බාගත කිරීම හෝ උඩුගත කිරීමේදී\n\t• සෘජු හිරු එළියෙන්</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">තව දැන ගන්න</string>
     <string name="post_shutdown_mode_dialog_title">තාපය හේතුවෙන් ඔබේ දුරකථනය අඩු බල ප්‍රකාරයක තිබුණි</string>
-    <string name="pulsar_enabled_notification_text">Pixel දැන් ඔබේ බැටරියේ දිගුකාලීන සෞඛ්‍යය සහ ක්‍රියාකාරිත්වය කළමනාකරණය කිරීමට උපකාරී වේ. ඔබට මෙය සැකසීම් තුළ ක්‍රියාවිරහිත කළ හැක.</string>
+    <string name="pulsar_enabled_notification_text">%1$s දැන් ඔබේ බැටරියේ දිගුකාලීන සෞඛ්‍යය සහ ක්‍රියාකාරිත්වය කළමනාකරණය කිරීමට උපකාරී වේ. ඔබට මෙය සැකසීම් තුළ ක්‍රියාවිරහිත කළ හැක.</string>
     <string name="pulsar_enabled_notification_title">බැටරි සෞඛ්‍ය සහාය ක්‍රියාත්මකයි</string>
     <string name="pulsar_reminder_notification_text">ඔබේ බැටරියේ දිගුකාලීන සෞඛ්‍යය සහ ක්‍රියාකාරිත්වය කළමනාකරණය කිරීමට උදවු කිරීම සඳහා බැටරි සෞඛ්‍යය සහය ක්‍රියාත්මක කරන්න</string>
     <string name="pulsar_reminder_notification_title">බැටරි සෞඛ්‍යය සහය ක්‍රියාවිරහිතයි</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">ඔබේ බැටරිය දිගු කාලයක් උණුසුම්ව පැවතුනි. ඔබේ බැටරිය තවදුරටත් සිසිල් වූ පසු සාමාන්‍ය ආරෝපණය නැවත ආරම්භ වනු ඇත</string>
     <string name="temp_defender_notify_title">බැටරිය ආරක්ෂා කිරීම සඳහා ආරෝපණය සීමා කර ඇත</string>
     <string name="thermometer_label">උෂ්ණත්වමානය</string>
-    <string name="too_hot_label">Pixel උණුසුම් වැඩිය</string>
+    <string name="too_hot_label">%1$s උණුසුම් වැඩිය</string>
     <string name="undo_action_sounddose">පසුගමනය කරන්න</string>
     <string name="volume_panel_clear_calling_title">පැහැදිලි ඇමතීම</string>
     <string name="volume_panel_device_settings_title">උපාංග සැකසීම්</string>

@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Телефон се охладио и поново ради нормално.\n\nТелефон може да се прегреје:\n\t• када обављате радње које троше пуно батерије, као што су радње у вези са видеом, играма и навигацијом\n\t• када преузимате или отпремате велике фајлове\n\t• када је изложен директној сунчевој светлости</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Сазнајте више</string>
     <string name="post_shutdown_mode_dialog_title">Телефон је био у режиму смањене потрошње енергије због прегревања</string>
-    <string name="pulsar_enabled_notification_text">Pixel сада помаже у управљању дугорочним стањем и перформансама батерије. То можете да искључите у Подешавањима.</string>
+    <string name="pulsar_enabled_notification_text">%1$s сада помаже у управљању дугорочним стањем и перформансама батерије. То можете да искључите у Подешавањима.</string>
     <string name="pulsar_enabled_notification_title">Помоћ у вези са стањем батерије је укључена</string>
     <string name="pulsar_reminder_notification_text">Укључите помоћ у вези са стањем батерије да бисте лакше управљали дугорочним стањем и перформансама батерије</string>
     <string name="pulsar_reminder_notification_title">Помоћ у вези са стањем батерије је искључена</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Батерија је била топла дуже време. Нормално пуњење ће се наставити када се батерија додатно охлади</string>
     <string name="temp_defender_notify_title">Пуњење је ограничено да би се заштитила батерија</string>
     <string name="thermometer_label">Термометар</string>
-    <string name="too_hot_label">Pixel је превише загрејан</string>
+    <string name="too_hot_label">%1$s је превише загрејан</string>
     <string name="undo_action_sounddose">Опозови</string>
     <string name="volume_panel_clear_calling_title">Разговетни позиви</string>
     <string name="volume_panel_device_settings_title">Подешавања уређаја</string>

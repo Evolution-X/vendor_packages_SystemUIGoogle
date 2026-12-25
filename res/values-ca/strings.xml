@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">El telèfon s\'ha refredat i torna a funcionar amb normalitat.\n\nEl telèfon es pot sobreescalfar quan:\n\t• Es fan activitats que consumeixen molta bateria, com ara mirar vídeos, jugar o navegar.\n\t• Es baixen o es pengen fitxers grans.\n\t• Està exposat a la llum solar directa.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Més informació</string>
     <string name="post_shutdown_mode_dialog_title">El telèfon estava en mode de baix consum per la calor</string>
-    <string name="pulsar_enabled_notification_text">Ara, Pixel t\'ajuda a gestionar l\'estat i el rendiment a llarg termini de la bateria. Pots desactivar aquesta opció a Configuració.</string>
+    <string name="pulsar_enabled_notification_text">Ara, %1$s t\'ajuda a gestionar l\'estat i el rendiment a llarg termini de la bateria. Pots desactivar aquesta opció a Configuració.</string>
     <string name="pulsar_enabled_notification_title">L\'assistència sobre l\'estat de la bateria està activada</string>
     <string name="pulsar_reminder_notification_text">Activa l\'assistència sobre l\'estat de la bateria per gestionar-ne l\'estat i el rendiment a llarg termini</string>
     <string name="pulsar_reminder_notification_title">L\'assistència sobre l\'estat de la bateria està desactivada</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">La bateria ha estat calenta durant un període llarg de temps. La càrrega normal es reprendrà quan la bateria s\'hagi refredat més.</string>
     <string name="temp_defender_notify_title">La càrrega està limitada per protegir la bateria</string>
     <string name="thermometer_label">Termòmetre</string>
-    <string name="too_hot_label">El Pixel està massa calent</string>
+    <string name="too_hot_label">El %1$s està massa calent</string>
     <string name="undo_action_sounddose">Desfés</string>
     <string name="volume_panel_clear_calling_title">Trucades nítides</string>
     <string name="volume_panel_device_settings_title">Configuració del dispositiu</string>

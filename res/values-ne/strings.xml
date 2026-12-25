@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">तपाईंको फोन सेलाएको छ र फेरि सामान्य रूपमा काम गर्न थालेको छ।\n\nनिम्न अवस्थामा फोन एकदमै तात्न सक्छ:\n\t• भिडियो बनाउने, गेम खेल्ने र नेभिगेट गर्ने जस्ता ब्याट्री धेरै खपत हुने गतिविधिहरू गर्दा\n\t• ठुला फाइलहरू डाउनलोड वा अपलोड गर्दा\n\t• सूर्यको सीधा प्रकाश पर्ने ठाउँमा राख्दा</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">थप जान्नुहोस्</string>
     <string name="post_shutdown_mode_dialog_title">तपाईंको फोन तातेकाले लो पावर मोड अन गरिएको थियो</string>
-    <string name="pulsar_enabled_notification_text">Pixel ले अहिले तपाईंको ब्याट्रीको दीर्घकालीन अवस्था र पर्फर्मेन्स व्यवस्थापन गर्न मद्दत गरिरहेको छ। तपाईं सेटिङमा गई यो सुविधा अफ गर्न सक्नुहुन्छ।</string>
+    <string name="pulsar_enabled_notification_text">%1$s ले अहिले तपाईंको ब्याट्रीको दीर्घकालीन अवस्था र पर्फर्मेन्स व्यवस्थापन गर्न मद्दत गरिरहेको छ। तपाईं सेटिङमा गई यो सुविधा अफ गर्न सक्नुहुन्छ।</string>
     <string name="pulsar_enabled_notification_title">ब्याट्रीको अवस्था सुधार्ने सुविधा अन छ</string>
     <string name="pulsar_reminder_notification_text">ब्याट्रीको दीर्घकालीन अवस्था र पर्फर्मेन्स व्यवस्थापन गर्न ब्याट्रीको अवस्था सुधार्ने सुविधा अन गर्नुहोस्</string>
     <string name="pulsar_reminder_notification_title">ब्याट्रीको अवस्था सुधार्ने सुविधा अफ छ</string>

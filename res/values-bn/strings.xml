@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">আপনার ফোন ঠাণ্ডা হয়ে গেছে এবং এটি আবার স্বাভাবিকভাবে কাজ করছে।\n\nএইসব ক্ষেত্রে আপনার ফোন খুব গরম হয়ে যেতে পারে:\n\t• ব্যাটারির চার্জ দ্রুত শেষ হয়ে যায় এমন অ্যাক্টিভিটি, যেমন ফোনে ভিডিও দেখা, গেম খেলা ও নেভিগেট করা\n\t• বড় ফাইল আপলোড বা ডাউনলোড করা\n\t• সরাসরি সূর্যের আলোয় রাখা</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">আরও জানুন</string>
     <string name="post_shutdown_mode_dialog_title">গরম হওয়ার কারণে আপনার ফোন লো পাওয়ার মোডে চলে গেছিল</string>
-    <string name="pulsar_enabled_notification_text">Pixel এখন আপনার ব্যাটারির আয়ু দীর্ঘস্থায়ী করা ও পারফর্ম্যান্স বাড়ানো ম্যানেজ করার ব্যাপারে সাহায্য করছে। আপনি সেটিংস থেকে এটি বন্ধ করতে পারবেন।</string>
+    <string name="pulsar_enabled_notification_text">%1$s এখন আপনার ব্যাটারির আয়ু দীর্ঘস্থায়ী করা ও পারফর্ম্যান্স বাড়ানো ম্যানেজ করার ব্যাপারে সাহায্য করছে। আপনি সেটিংস থেকে এটি বন্ধ করতে পারবেন।</string>
     <string name="pulsar_enabled_notification_title">ব্যাটারির আয়ু সংক্রান্ত সহায়তা চালু রয়েছে</string>
     <string name="pulsar_reminder_notification_text">আপনার ব্যাটারি যাতে দীর্ঘ সময় ধরে ভালো থাকে তার জন্য ব্যাটারির আয়ু ম্যানেজ করতে ব্যাটারির আয়ু সংক্রান্ত সহায়তা চালু করুন</string>
     <string name="pulsar_reminder_notification_title">ব্যাটারির আয়ু সংক্রান্ত সহায়তা বন্ধ আছে</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">আপনার ব্যাটারি দীর্ঘ সময় ধরে গরম হয়ে আছে। এটি আরও ঠান্ডা হলে, স্বাভাবিক চার্জিং আবার চালু হবে</string>
     <string name="temp_defender_notify_title">ব্যাটারি সুরক্ষিত রাখতে চার্জিং সীমিত করা হয়েছে</string>
     <string name="thermometer_label">থার্মোমিটার</string>
-    <string name="too_hot_label">Pixel অতিরিক্ত গরম হয়ে গেছে</string>
+    <string name="too_hot_label">%1$s অতিরিক্ত গরম হয়ে গেছে</string>
     <string name="undo_action_sounddose">আগের অবস্থায় ফিরুন</string>
     <string name="volume_panel_clear_calling_title">ক্লিয়ার কলিং</string>
     <string name="volume_panel_device_settings_title">ডিভাইস সেটিংস</string>

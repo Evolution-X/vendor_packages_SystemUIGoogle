@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Din telefon er kølet ned og fungerer igen normalt.\n\nDin telefon kan blive for varm, hvis:\n\t• Du bruger batterikrævende funktioner som f.eks. video, spil og navigation\n\t• Du downloader eller uploader store filer\n\t• Den er i direkte sollys</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Få flere oplysninger</string>
     <string name="post_shutdown_mode_dialog_title">Din telefon var i strømbesparende tilstand på grund af varme</string>
-    <string name="pulsar_enabled_notification_text">Pixel hjælper nu med at administrere dit batteris tilstand og ydeevne på lang sigt. Du kan deaktivere dette i Indstillinger.</string>
+    <string name="pulsar_enabled_notification_text">%1$s hjælper nu med at administrere dit batteris tilstand og ydeevne på lang sigt. Du kan deaktivere dette i Indstillinger.</string>
     <string name="pulsar_enabled_notification_title">Hjælp til batteritilstand er aktiveret</string>
     <string name="pulsar_reminder_notification_text">Aktivér Hjælp til batteritilstand for at få hjælp til at administrere dit batteris tilstand og ydeevne på lang sigt</string>
     <string name="pulsar_reminder_notification_title">Hjælp til batteritilstand er deaktiveret</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Dit batteri var varmt i længere tid. Normal opladning genoptages, når dit batteri er kølet yderligere ned</string>
     <string name="temp_defender_notify_title">Opladningen er begrænset for at beskytte batteriet</string>
     <string name="thermometer_label">Termometer</string>
-    <string name="too_hot_label">Din Pixel er for varm</string>
+    <string name="too_hot_label">Din %1$s er for varm</string>
     <string name="undo_action_sounddose">Fortryd</string>
     <string name="volume_panel_clear_calling_title">Klar opkaldslyd</string>
     <string name="volume_panel_device_settings_title">Enhedsindstillinger</string>

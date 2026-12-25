@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefon se je ohladil in znova deluje normalno.\n\nTelefon se lahko pregreje, če:\n\t• izvajate dejavnosti z visoko porabo energije baterije, kot so ogled videoposnetkov, igre in navigacija;\n\t• prenašate ali nalagate velike datoteke;\n\t• je izpostavljen neposredni sončni svetlobi.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Več o tem</string>
     <string name="post_shutdown_mode_dialog_title">Telefon je bil v načinu nizke porabe zaradi previsoke temperature</string>
-    <string name="pulsar_enabled_notification_text">Pixel zdaj pomaga upravljati dolgoročno stanje in učinkovitost delovanja baterije. To lahko izklopite v nastavitvah.</string>
+    <string name="pulsar_enabled_notification_text">%1$s zdaj pomaga upravljati dolgoročno stanje in učinkovitost delovanja baterije. To lahko izklopite v nastavitvah.</string>
     <string name="pulsar_enabled_notification_title">Pomoč pri ohranjanju zdravja baterije je vklopljena</string>
     <string name="pulsar_reminder_notification_text">Vklopite pomoč pri ohranjanju zdravja baterije, ki vam bo pomagala upravljati dolgoročno stanje in učinkovitost delovanja baterije.</string>
     <string name="pulsar_reminder_notification_title">Pomoč pri ohranjanju zdravja baterije je izklopljena</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Baterija je bila dalj časa topla. Običajno polnjenje se bo nadaljevalo, ko se bo baterija še bolj ohladila.</string>
     <string name="temp_defender_notify_title">Polnjenje je omejeno zaradi zaščite baterije</string>
     <string name="thermometer_label">Toplomer</string>
-    <string name="too_hot_label">Telefon Pixel je prevroč</string>
+    <string name="too_hot_label">Telefon %1$s je prevroč</string>
     <string name="undo_action_sounddose">Razveljavi</string>
     <string name="volume_panel_clear_calling_title">Jasen zvok klica</string>
     <string name="volume_panel_device_settings_title">Nastavitve naprave</string>

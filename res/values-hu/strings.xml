@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefonja lehűlt, és újra megfelelően működik.\n\nA telefon akkor melegedhet túl, ha:\n\t• Ön energiaigényes tevékenységeket végez, például videót néz, játszik vagy navigációt használ;\n\t• Ön nagy fájlokat tölt le vagy fel;\n\t• közvetlen napfény éri a telefont.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">További információ</string>
     <string name="post_shutdown_mode_dialog_title">A telefon a magas hőmérséklet miatt alacsony energiafogyasztási módban volt</string>
-    <string name="pulsar_enabled_notification_text">A Pixel mostantól segít az akkumulátor hosszú távú állapotának és teljesítményének kezelésében. Ezt a funkciót a beállítások között lehet kikapcsolni.</string>
+    <string name="pulsar_enabled_notification_text">A %1$s mostantól segít az akkumulátor hosszú távú állapotának és teljesítményének kezelésében. Ezt a funkciót a beállítások között lehet kikapcsolni.</string>
     <string name="pulsar_enabled_notification_title">Az akkumulátor állapotával kapcsolatos segítség be van kapcsolva</string>
     <string name="pulsar_reminder_notification_text">Kapcsolja be az akkumulátor állapotával kapcsolatos segítséget, amely segít az akkumulátor hosszú távú állapotának és teljesítményének kezelésében.</string>
     <string name="pulsar_reminder_notification_title">Az akkumulátor állapotával kapcsolatos segítség ki van kapcsolva</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Az akkumulátor hosszú ideig meleg volt. A normál töltés akkor folytatódik, amikor az akkumulátor jobban lehűlt.</string>
     <string name="temp_defender_notify_title">A töltés korlátozva van az akkumulátor védelme érdekében</string>
     <string name="thermometer_label">Hőmérő</string>
-    <string name="too_hot_label">A Pixel telefon túl forró</string>
+    <string name="too_hot_label">A %1$s telefon túl forró</string>
     <string name="undo_action_sounddose">Visszavonás</string>
     <string name="volume_panel_clear_calling_title">Tiszta hívás</string>
     <string name="volume_panel_device_settings_title">Eszközbeállítások</string>

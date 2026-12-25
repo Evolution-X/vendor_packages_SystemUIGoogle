@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">আপোনাৰ ফ’নটো ঠাণ্ডা হৈ পুনৰ স্বাভাৱিকভাৱে চলি আছে।\n\nআপোনাৰ ফ’নটো এই পৰিস্থিতিসমূহত অধিক বেছি গৰম হ’ব পাৰে:\n\t• ভিডিঅ’, গে’মিং আৰু নেভিগে’ট কৰাৰ দৰে অত্যধিক বেটাৰী ব্যৱহাৰ কৰা কাৰ্যকলাপ কৰা\n\t• ডাঙৰ ফাইলসমূহ ডাউনল’ড বা আপল’ড কৰা\n\t• সূৰ্যৰ পোহৰ পোনপটীয়াকৈ পৰা</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">অধিক জানক</string>
     <string name="post_shutdown_mode_dialog_title">গৰমৰ বাবে আপোনাৰ ফ’নটো কম পাৱাৰৰ ম’ডত আছে</string>
-    <string name="pulsar_enabled_notification_text">Pixelএ এতিয়া আপোনাৰ বেটাৰীৰ দীঘলীয়া সময়ৰ স্বাস্থ্য আৰু কাৰ্যদক্ষতা পৰিচালনা কৰাত সহায় কৰি আছে। আপুনি ছেটিঙত এই সুবিধাটো অফ কৰিব পাৰে।</string>
+    <string name="pulsar_enabled_notification_text">%1$sএ এতিয়া আপোনাৰ বেটাৰীৰ দীঘলীয়া সময়ৰ স্বাস্থ্য আৰু কাৰ্যদক্ষতা পৰিচালনা কৰাত সহায় কৰি আছে। আপুনি ছেটিঙত এই সুবিধাটো অফ কৰিব পাৰে।</string>
     <string name="pulsar_enabled_notification_title">বেটাৰীৰ স্বাস্থ্য সম্পৰ্কীয় সহায়ক অন আছে</string>
     <string name="pulsar_reminder_notification_text">আপোনাৰ বেটাৰীৰ দীঘলীয়া সময়ৰ বেটাৰীৰ স্বাস্থ্য আৰু কাৰ্যদক্ষতা পৰিচালনা কৰাত সহায় কৰিবলৈ বেটাৰীৰ স্বাস্থ্য সম্পৰ্কীয় সহায় অন কৰক।</string>
     <string name="pulsar_reminder_notification_title">বেটাৰীৰ স্বাস্থ্য সম্পৰ্কীয় সহায় অফ আছে</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">এক দীঘলীয়া সময়ৰ বাবে আপোনাৰ বেটাৰী গৰম হৈ আছিল। আপোনাৰ বেটাৰী আৰু ঠাণ্ডা হ’লে স্বাভাৱিক চাৰ্জিং পুনৰ আৰম্ভ হ’ব</string>
     <string name="temp_defender_notify_title">বেটাৰী সুৰক্ষিত কৰিবলৈ চাৰ্জিং সীমিত কৰা হৈছে</string>
     <string name="thermometer_label">থাৰ্ম’মিটাৰ</string>
-    <string name="too_hot_label">Pixel বেছি গৰম হৈছে</string>
+    <string name="too_hot_label">%1$s বেছি গৰম হৈছে</string>
     <string name="undo_action_sounddose">আনডু কৰক</string>
     <string name="volume_panel_clear_calling_title">স্পষ্ট কলিং</string>
     <string name="volume_panel_device_settings_title">ডিভাইচৰ ছেটিং</string>

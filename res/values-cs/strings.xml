@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefon vychladl a zase funguje normálně.\n\nTelefon se může přehřát v následujících situacích:\n\t• Při činnostech náročných na baterii, jako jsou přehrávání videí, hraní her a navigace\n\t• Při stahování nebo odesílání velkých souborů\n\t• Na přímém slunci</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Další informace</string>
     <string name="post_shutdown_mode_dialog_title">Telefon byl kvůli přehřátí v režimu nízké spotřeby</string>
-    <string name="pulsar_enabled_notification_text">Pixel teď pomáhá dlouhodobě udržovat stav a výkon baterie. Tuhle funkci můžete vypnout v nastavení.</string>
+    <string name="pulsar_enabled_notification_text">%1$s teď pomáhá dlouhodobě udržovat stav a výkon baterie. Tuhle funkci můžete vypnout v nastavení.</string>
     <string name="pulsar_enabled_notification_title">Asistence s výdrží baterie je zapnutá</string>
     <string name="pulsar_reminder_notification_text">Zapněte asistenci s výdrží baterie, která vám pomůže zachovat dlouhodobě stav a výkon baterie.</string>
     <string name="pulsar_reminder_notification_title">Je vypnutá pomoc s výdrží baterie</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Baterie byla delší dobu teplá. Normální nabíjení bude pokračovat, až baterie ještě víc vychladne.</string>
     <string name="temp_defender_notify_title">Nabíjení je kvůli ochraně baterie omezeno</string>
     <string name="thermometer_label">Teploměr</string>
-    <string name="too_hot_label">Telefon Pixel je příliš horký</string>
+    <string name="too_hot_label">Telefon %1$s je příliš horký</string>
     <string name="undo_action_sounddose">Vrátit zpět</string>
     <string name="volume_panel_clear_calling_title">Čistý zvuk volání</string>
     <string name="volume_panel_device_settings_title">Nastavení zařízení</string>

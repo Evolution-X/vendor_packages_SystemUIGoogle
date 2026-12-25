@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Điện thoại của bạn đã nguội và đang chạy bình thường trở lại.\n\nĐiện thoại có thể bị quá nóng khi bạn:\n\t• Làm những việc tiêu hao nhiều pin như xem video, chơi trò chơi và tìm đường\n\t• Tải xuống hoặc tải lên các tệp có dung lượng lớn\n\t• Để điện thoại dưới ánh nắng trực tiếp</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Tìm hiểu thêm</string>
     <string name="post_shutdown_mode_dialog_title">Điện thoại đã chuyển sang chế độ tiết kiệm pin do quá nóng</string>
-    <string name="pulsar_enabled_notification_text">Giờ đây, Pixel giúp quản lý tình trạng và hiệu suất pin trong thời gian dài. Bạn có thể tắt chế độ này trong phần Cài đặt.</string>
+    <string name="pulsar_enabled_notification_text">Giờ đây, %1$s giúp quản lý tình trạng và hiệu suất pin trong thời gian dài. Bạn có thể tắt chế độ này trong phần Cài đặt.</string>
     <string name="pulsar_enabled_notification_title">Tính năng hỗ trợ tình trạng pin đang bật</string>
     <string name="pulsar_reminder_notification_text">Bật tính năng hỗ trợ tình trạng pin để giúp quản lý tình trạng và hiệu suất của pin trong thời gian dài</string>
     <string name="pulsar_reminder_notification_title">Tính năng hỗ trợ tình trạng pin đang tắt</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Pin của bạn đã ấm trong một khoảng thời gian dài. Quá trình sạc bình thường sẽ tiếp tục khi pin nguội bớt</string>
     <string name="temp_defender_notify_title">Quá trình sạc bị hạn chế để bảo vệ pin</string>
     <string name="thermometer_label">Nhiệt kế</string>
-    <string name="too_hot_label">Điện thoại Pixel quá nóng</string>
+    <string name="too_hot_label">Điện thoại %1$s quá nóng</string>
     <string name="undo_action_sounddose">Huỷ</string>
     <string name="volume_panel_clear_calling_title">Khử tiếng ồn</string>
     <string name="volume_panel_device_settings_title">Cài đặt thiết bị</string>

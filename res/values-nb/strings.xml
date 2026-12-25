@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefonen er avkjølt og fungerer som normalt igjen.\n\nTelefonen kan bli for varm når du\n\t• bruker batterikrevende funksjoner som video, spill og navigering\n\t• laster ned eller opp store filer\n\t• er i direkte sollys</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Finn ut mer</string>
     <string name="post_shutdown_mode_dialog_title">Telefonen var i batterisparingsmodus på grunn av varme</string>
-    <string name="pulsar_enabled_notification_text">Nå hjelper Pixel deg med å administrere batteriets langsiktige tilstand og ytelse. Du kan slå av denne funksjonen i innstillingene.</string>
+    <string name="pulsar_enabled_notification_text">Nå hjelper %1$s deg med å administrere batteriets langsiktige tilstand og ytelse. Du kan slå av denne funksjonen i innstillingene.</string>
     <string name="pulsar_enabled_notification_title">Hjelp for batteritilstand er på</string>
     <string name="pulsar_reminder_notification_text">Slå på hjelp med batteritilstand for å administrere batteriets langsiktige tilstand og ytelse</string>
     <string name="pulsar_reminder_notification_title">Hjelp med batteritilstand er av</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Batteriet har vært varmt i en lengre periode. Normal lading gjenopptas når batteriet er blitt enda kjøligere.</string>
     <string name="temp_defender_notify_title">Ladingen er begrenset for å beskytte batteriet</string>
     <string name="thermometer_label">Termometer</string>
-    <string name="too_hot_label">Pixel er for varm</string>
+    <string name="too_hot_label">%1$s er for varm</string>
     <string name="undo_action_sounddose">Angre</string>
     <string name="volume_panel_clear_calling_title">Klare samtaler</string>
     <string name="volume_panel_device_settings_title">Enhetsinnstillinger</string>

@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefon se ohladio i ponovo radi normalno.\n\nTelefon se može pregrijati prilikom:\n\t• aktivnosti koje intenzivno koriste bateriju, kao što su videozapis, igra i kretanje\n\t• preuzimanja ili otpremanja velikih fajlova\n\t• izloženosti direktnoj sunčevoj svjetlosti</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Saznajte više</string>
     <string name="post_shutdown_mode_dialog_title">Telefon je u načinu rada niske potrošnje energije zbog pregrijavanja</string>
-    <string name="pulsar_enabled_notification_text">Pixel vam sada pomaže da upravljate dugoročnim stanjem i performansama baterije. To možete isključiti u Postavkama.</string>
+    <string name="pulsar_enabled_notification_text">%1$s vam sada pomaže da upravljate dugoročnim stanjem i performansama baterije. To možete isključiti u Postavkama.</string>
     <string name="pulsar_enabled_notification_title">Uključena je pomoć za stanje baterije</string>
     <string name="pulsar_reminder_notification_text">Uključite pomoć za stanje baterije da upravljate dugoročnim stanjem i performansama baterije</string>
     <string name="pulsar_reminder_notification_title">Pomoć za stanje baterije je isključena</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Baterija je bila topla duži period. Normalno punjenje će se nastaviti kada se baterija dodatno ohladi</string>
     <string name="temp_defender_notify_title">Punjenje je ograničeno radi zaštite baterije</string>
     <string name="thermometer_label">Termometar</string>
-    <string name="too_hot_label">Pixel se previše zagrijao</string>
+    <string name="too_hot_label">%1$s se previše zagrijao</string>
     <string name="undo_action_sounddose">Poništi</string>
     <string name="volume_panel_clear_calling_title">Razgovijetni pozivi</string>
     <string name="volume_panel_device_settings_title">Postavke uređaja</string>

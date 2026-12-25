@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">手机已降温，并恢复正常运行。\n\n以下情况可能会导致手机过热：\n\t• 使用耗电量较高的应用，例如视频、游戏和导航应用\n\t• 下载或上传大型文件\n\t• 受阳光直射</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">了解详情</string>
     <string name="post_shutdown_mode_dialog_title">手机因过热而处于低功耗模式</string>
-    <string name="pulsar_enabled_notification_text">Pixel 正在帮助管理电池的长期健康状况和性能。您可以在“设置”中关闭此功能。</string>
+    <string name="pulsar_enabled_notification_text">%1$s 正在帮助管理电池的长期健康状况和性能。您可以在“设置”中关闭此功能。</string>
     <string name="pulsar_enabled_notification_title">电池健康度辅助功能已开启</string>
     <string name="pulsar_reminder_notification_text">开启电池健康度辅助功能，以便更好地管理电池的长期健康度和性能</string>
     <string name="pulsar_reminder_notification_title">电池健康度辅助功能已关闭</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">电池长时间处于高温状态。待电池温度进一步降低后，就会恢复正常充电</string>
     <string name="temp_defender_notify_title">为保护电池，系统已限制充电</string>
     <string name="thermometer_label">温度计</string>
-    <string name="too_hot_label">Pixel 过热</string>
+    <string name="too_hot_label">%1$s 过热</string>
     <string name="undo_action_sounddose">撤销</string>
     <string name="volume_panel_clear_calling_title">清晰通话</string>
     <string name="volume_panel_device_settings_title">设备设置</string>

@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Tālrunis ir atdzisis un atkal darbojas normāli.\n\nTālrunis var pārkarst, ja:\n\t• tiek veiktas darbības, kas patērē daudz akumulatora enerģijas, piemēram, video skatīšanās, spēļu spēlēšana un navigācijas izmantošana;\n\t• tiek lejupielādēti vai augšupielādēti lieli faili;\n\t• tālrunis atrodas tiešos saules staros.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Uzzināt vairāk</string>
     <string name="post_shutdown_mode_dialog_title">Tālrunis karstuma dēļ darbojās enerģijas taupīšanas režīmā</string>
-    <string name="pulsar_enabled_notification_text">Tagad Pixel palīdz pārvaldīt akumulatora stāvokli un veiktspēju ilgtermiņā. To var izslēgt iestatījumos.</string>
+    <string name="pulsar_enabled_notification_text">Tagad %1$s palīdz pārvaldīt akumulatora stāvokli un veiktspēju ilgtermiņā. To var izslēgt iestatījumos.</string>
     <string name="pulsar_enabled_notification_title">Akumulatora stāvokļa palīdzības funkcija ir ieslēgta</string>
     <string name="pulsar_reminder_notification_text">Ieslēdziet akumulatora stāvokļa palīdzības funkciju, lai pārvaldītu akumulatora stāvokli un veiktspēju ilgtermiņā.</string>
     <string name="pulsar_reminder_notification_title">Akumulatora stāvokļa palīdzības funkcija ir izslēgta</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Jūsu akumulators ilgāku laiku bija silts. Tiklīdz akumulators būs vairāk atdzisis, tiks atsākta normāla uzlāde.</string>
     <string name="temp_defender_notify_title">Lai aizsargātu akumulatoru, uzlāde ir ierobežota</string>
     <string name="thermometer_label">Termometrs</string>
-    <string name="too_hot_label">Pixel tālrunis ir pārāk karsts</string>
+    <string name="too_hot_label">%1$s tālrunis ir pārāk karsts</string>
     <string name="undo_action_sounddose">Atsaukt</string>
     <string name="volume_panel_clear_calling_title">Skaidri zvani</string>
     <string name="volume_panel_device_settings_title">Ierīces iestatījumi</string>

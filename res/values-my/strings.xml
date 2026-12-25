@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">သင့်ဖုန်း အေးသွားပြီး ပုံမှန်အတိုင်း ပြန်လုပ်ဆောင်နေပါပြီ။\n\nအောက်ပါအချိန်များတွင် ဖုန်းအလွန်ပူလာနိုင်သည်-\n\t• ဗီဒီယိုကြည့်ခြင်း၊ ဂိမ်းကစားခြင်း၊ လမ်းညွှန်သုံးခြင်းကဲ့သို့သော ဘက်ထရီအလွန်သုံးသည့် လုပ်ဆောင်ချက်များသုံးခြင်း\n\t• ဖိုင်ကြီးများ ဒေါင်းလုဒ် (သို့) အပ်လုဒ်လုပ်ခြင်း\n\t• နေရောင်တိုက်ရိုက်ထိတွေ့ခြင်း</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">ပိုလေ့လာရန်</string>
     <string name="post_shutdown_mode_dialog_title">အပူချိန်ကြောင့် သင့်ဖုန်းသည် စွမ်းအားနိမ့်မုဒ်တွင် ရှိခဲ့သည်</string>
-    <string name="pulsar_enabled_notification_text">Pixel သည် သင့်ဘက်ထရီ၏ ရေရှည်ခံမှုနှင့် စွမ်းဆောင်ရည်တို့ကို ကူညီစီမံပေးနေသည်။ ၎င်းကို ဆက်တင်များတွင် ပိတ်နိုင်သည်။</string>
+    <string name="pulsar_enabled_notification_text">%1$s သည် သင့်ဘက်ထရီ၏ ရေရှည်ခံမှုနှင့် စွမ်းဆောင်ရည်တို့ကို ကူညီစီမံပေးနေသည်။ ၎င်းကို ဆက်တင်များတွင် ပိတ်နိုင်သည်။</string>
     <string name="pulsar_enabled_notification_title">ဘက်ထရီအခြေအနေ အထောက်အကူ ဖွင့်ထားသည်</string>
     <string name="pulsar_reminder_notification_text">သင့်ဘက်ထရီ၏ ရေရှည်ခံမှုနှင့် စွမ်းဆောင်ရည်တို့ကို ကူညီစီမံရန်အတွက် ဘက်ထရီအခြေအနေ အထောက်အကူ ဖွင့်ပါ</string>
     <string name="pulsar_reminder_notification_title">ဘက်ထရီအခြေအနေ အထောက်အကူ ပိတ်ထားသည်</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">သင့်ဘက်ထရီသည် အချိန်ကြာမြင့်စွာ နွေးနေသည်။ ဘက်ထရီပြန်အေးသွားသည်နှင့် ပုံမှန်အားသွင်းခြင်း ဆက်လုပ်မည်</string>
     <string name="temp_defender_notify_title">ဘက်ထရီကို ကာကွယ်ရန် အားသွင်းခြင်းကို အကန့်အသတ် ထားရှိသည်</string>
     <string name="thermometer_label">သာမိုမီတာ</string>
-    <string name="too_hot_label">Pixel အလွန်ပူနေသည်</string>
+    <string name="too_hot_label">%1$s အလွန်ပူနေသည်</string>
     <string name="undo_action_sounddose">နောက်ပြန်ရန်</string>
     <string name="volume_panel_clear_calling_title">ဖုန်းဆူညံသံဖျောက်ရန်</string>
     <string name="volume_panel_device_settings_title">စက်ဆက်တင်များ</string>

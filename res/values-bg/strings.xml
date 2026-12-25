@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Телефонът ви се е охладил и отново работи нормално.\n\nТой може да прегрее, когато:\n\t• извършвате дейности, които изразходват много от батерията, като например гледане на видеоклипове, играене на игри и използване на навигация;\n\t• изтегляте или качвате големи файлове;\n\t• е изложен на пряка слънчева светлина.</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Научете повече</string>
     <string name="post_shutdown_mode_dialog_title">Телефонът ви бе в режим на ниска мощност поради загряване</string>
-    <string name="pulsar_enabled_notification_text">Pixel вече помага за управление на състоянието и ефективността на батерията ви в дългосрочен план. Можете да го изключите от настройките.</string>
+    <string name="pulsar_enabled_notification_text">%1$s вече помага за управление на състоянието и ефективността на батерията ви в дългосрочен план. Можете да го изключите от настройките.</string>
     <string name="pulsar_enabled_notification_title">Функцията за съдействие за състоянието на батерията е включена</string>
     <string name="pulsar_reminder_notification_text">Включете функцията за съдействие за състоянието на батерията, за да управлявате състоянието и ефективността ѝ в дългосрочен план</string>
     <string name="pulsar_reminder_notification_title">Функцията за съдействие за състоянието на батерията е изключена</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Батерията ви бе топла за продължителен период от време. Нормалното зареждане ще се възобнови, след като батерията ви се охлади още</string>
     <string name="temp_defender_notify_title">Зареждането е ограничено с цел запазване на батерията</string>
     <string name="thermometer_label">Термометър</string>
-    <string name="too_hot_label">Pixel е твърде горещ</string>
+    <string name="too_hot_label">%1$s е твърде горещ</string>
     <string name="undo_action_sounddose">Отмяна</string>
     <string name="volume_panel_clear_calling_title">Обаждане с ясен звук</string>
     <string name="volume_panel_device_settings_title">Настройки на устройството</string>

@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Telefon on maha jahtunud ja töötab taas tavapäraselt.\n\nTelefon võib soojeneda järgmistel põhjustel.\n\t• Suure akukasutusega tegevuse, nagu videote, mängude ja liikumisjuhiste tõttu\n\t• Suurte failide alla- või üleslaadimise tõttu\n\t• Otsese päikesevalguse käes olemise tõttu</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Lisateave</string>
     <string name="post_shutdown_mode_dialog_title">Telefon oli kuumuse tõttu väikese energiakasutusega režiimis</string>
-    <string name="pulsar_enabled_notification_text">Pixel aitab praegu teie aku pikka kasutusiga ja toimivust tagada. Saate selle seadetes välja lülitada.</string>
+    <string name="pulsar_enabled_notification_text">%1$s aitab praegu teie aku pikka kasutusiga ja toimivust tagada. Saate selle seadetes välja lülitada.</string>
     <string name="pulsar_enabled_notification_title">Aku seisukorra abi on sisse lülitatud</string>
     <string name="pulsar_reminder_notification_text">Lülitage sisse aku seisukorra abi, et aidata aku pikka kasutusiga ja toimivust tagada</string>
     <string name="pulsar_reminder_notification_title">Aku seisukorra abi on välja lülitatud</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Teie aku oli pikema aja vältel soe. Tavapärane laadimine jätkub, kui teie aku on maha jahtunud.</string>
     <string name="temp_defender_notify_title">Aku kaitsmiseks on laadimine piiratud</string>
     <string name="thermometer_label">Termomeeter</string>
-    <string name="too_hot_label">Pixel on liiga kuum</string>
+    <string name="too_hot_label">%1$s on liiga kuum</string>
     <string name="undo_action_sounddose">Võta tagasi</string>
     <string name="volume_panel_clear_calling_title">Selge heliga helistamine</string>
     <string name="volume_panel_device_settings_title">Seadme seaded</string>

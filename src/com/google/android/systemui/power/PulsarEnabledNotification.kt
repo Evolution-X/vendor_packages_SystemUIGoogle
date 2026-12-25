@@ -19,7 +19,11 @@ class PulsarEnabledNotification(
 ) {
     fun sendNotification() {
         Log.d(TAG, "sendNotification")
-        val text = context.getString(R.string.pulsar_enabled_notification_text)
+        val text =
+            context.getString(
+                R.string.pulsar_enabled_notification_text,
+                PowerUtils.getDeviceName(),
+            )
         val builder =
             NotificationCompat.Builder(context, "BAT")
                 .setSmallIcon(R.drawable.ic_settings_gear)

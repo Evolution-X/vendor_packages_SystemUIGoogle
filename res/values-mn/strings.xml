@@ -79,7 +79,7 @@
     <string name="post_shutdown_mode_dialog_description">Таны утас хөрсөн бөгөөд эргээд хэвийн ажиллаж байна.\n\nТаны утас дараах тохиолдолд хэт халах боломжтой:\n\t• Видео, тоглоом, зам заагч зэрэг батарейн цэнэг ихээр зарцуулдаг үйл ажиллагааг ашиглах\n\t• Том файл татах, байршуулах\n\t• Шууд нарны тусгалд байх</string>
     <string name="post_shutdown_mode_dialog_learn_more_button_text">Нэмэлт мэдээлэл авах</string>
     <string name="post_shutdown_mode_dialog_title">Таны утас халсны улмаас бага тэжээлийн горимд байсан</string>
-    <string name="pulsar_enabled_notification_text">Pixel одоо таны батарейн цэнэгийг удаан барих, гүйцэтгэлийг нь удирдахад тусалж байна. Та үүнийг Тохиргооноос унтрааж болно.</string>
+    <string name="pulsar_enabled_notification_text">%1$s одоо таны батарейн цэнэгийг удаан барих, гүйцэтгэлийг нь удирдахад тусалж байна. Та үүнийг Тохиргооноос унтрааж болно.</string>
     <string name="pulsar_enabled_notification_title">Цэнэг барилтын туслах асаалттай байна</string>
     <string name="pulsar_reminder_notification_text">Цэнэг удаан барих, гүйцэтгэлийг удирдахад туслахын тулд цэнэг барилтын туслахыг асаана уу</string>
     <string name="pulsar_reminder_notification_title">Цэнэг барилтын туслах унтраалттай байна</string>
@@ -127,7 +127,7 @@
     <string name="temp_defender_notify_des">Таны батарей удаан хугацааны турш халуун байсан. Таны батарей сайн хөрсний дараа хэвийн байдлаар үргэлжлүүлэн цэнэглэнэ</string>
     <string name="temp_defender_notify_title">Батарейг хамгаалахын тулд цэнэглэхийг хязгаарласан</string>
     <string name="thermometer_label">Термометр</string>
-    <string name="too_hot_label">Pixel хэт халуун байна</string>
+    <string name="too_hot_label">%1$s хэт халуун байна</string>
     <string name="undo_action_sounddose">Болих</string>
     <string name="volume_panel_clear_calling_title">Тод дуудлага</string>
     <string name="volume_panel_device_settings_title">Төхөөрөмжийн тохиргоо</string>
